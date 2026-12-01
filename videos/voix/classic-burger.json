@@ -1,0 +1,9 @@
+{
+  "lignes": [
+    {"id": "l1", "perso": "momo",  "voix": "fr_FR-tom-medium",   "vitesse": 1.05, "texte": "Lina ! T'as vu la nouveauté chez Classic Burger ?"},
+    {"id": "l2", "perso": "lina",  "voix": "fr_FR-siwis-medium", "vitesse": 0.85, "texte": "Quoi encore, Momo ?"},
+    {"id": "l3", "perso": "momo",  "voix": "fr_FR-tom-medium",   "vitesse": 1.08, "texte": "Les cartes de visite Classic Burger zéro six sont disponibles dès maintenant !", "affiche": "Les cartes de visite Classic Burger 06 sont disponibles dès maintenant !"},
+    {"id": "l4", "perso": "lina",  "voix": "fr_FR-siwis-medium", "vitesse": 0.95, "texte": "Au moins, tu ne perdras plus leur numéro !"},
+    {"id": "l5", "perso": "momo",  "voix": "fr_FR-tom-medium",   "vitesse": 0.9,  "texte": "Mmmmmh... Classic Burger !", "affiche": "Mmmmm… Classic Burger !"}
+  ]
+}

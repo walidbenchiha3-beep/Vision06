@@ -55,6 +55,22 @@ videos/
 └── .claude/skills/              # skills officiels Remotion
 ```
 
+## Pub « Classic Burger 06 » (composition `ClassicBurger06`)
+
+Publicité verticale 30 s, 1080×1920, 30 i/s, avec deux personnages originaux (Momo et Lina),
+une ville futuriste 3D, un ludospace noir et or, une carte de visite holographique et un final noir et or.
+
+```bash
+.venv/bin/python scripts/dialogues.py voix/classic-burger.json   # voix + données de synchro labiale
+.venv/bin/python scripts/audio_classic_burger.py                 # musique originale + bruitages
+bash scripts/render.sh ClassicBurger06 classic-burger-06         # export MP4
+```
+
+- Dialogues : `voix/classic-burger.json` (voix Piper Tom pour Momo, Siwis pour Lina).
+- Synchro labiale : ouverture, largeur et sifflantes de la bouche calculées image par image depuis l'audio.
+- Découpage des plans : `src/classic-burger/types.ts` (`PLANS`, `REPLIQUES`).
+- Musique et bruitages synthétisés par code (numpy/scipy) : aucun sample externe, libres de droits.
+
 ## Format d'export iPhone
 
 H.264 High (avc1) · yuv420p · BT.709 · AAC-LC 48 kHz stéréo · `+faststart`.
