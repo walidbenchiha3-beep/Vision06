@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+out/
+# Modèles de voix Piper (~130 Mo) : réinstallés par scripts/installer.sh
+voices/*.onnx
+voices/*.onnx.json
+voices/MODEL_CARD

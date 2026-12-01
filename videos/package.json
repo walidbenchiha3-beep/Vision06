@@ -1,0 +1,43 @@
+{
+  "name": "vision06-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Studio vidéo Vision06 — Remotion, Three.js, React Three Fiber, FFmpeg, voix off FR (Piper)",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "voix": "bash scripts/voix.sh",
+    "render": "bash scripts/render.sh",
+    "render:demo": "bash scripts/render.sh Demo",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/effects": "^4.0.548",
+    "@remotion/fonts": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "@remotion/layout-utils": "^4.0.548",
+    "@remotion/light-leaks": "^4.0.548",
+    "@remotion/lottie": "^4.0.548",
+    "@remotion/media": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "@remotion/motion-blur": "^4.0.548",
+    "@remotion/noise": "^4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/shapes": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@remotion/transitions": "^4.0.548",
+    "mediabunny": "^1.66.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.548",
+    "three": "^0.181.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/three": "^0.181.0",
+    "typescript": "5.9"
+  }
+}

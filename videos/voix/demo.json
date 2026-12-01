@@ -1,0 +1,22 @@
+{
+  "voix": "fr-siwis-medium",
+  "vitesse": 1.0,
+  "scenes": [
+    {
+      "id": "intro",
+      "texte": "Bienvenue dans le studio vidéo de Vision zéro six."
+    },
+    {
+      "id": "trois-d",
+      "texte": "Ici, la 3D prend vie, image par image, directement dans le code."
+    },
+    {
+      "id": "motion",
+      "texte": "Animations, transitions et effets cinéma : tout est généré par le code."
+    },
+    {
+      "id": "outro",
+      "texte": "Exportée en MP4, prête pour votre iPhone. À vous de jouer !"
+    }
+  ]
+}

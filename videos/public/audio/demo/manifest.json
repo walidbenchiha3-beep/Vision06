@@ -1,0 +1,22 @@
+{
+  "intro": {
+    "fichier": "audio/demo/intro.wav",
+    "duree": 2.972,
+    "texte": "Bienvenue dans le studio vidéo de Vision zéro six."
+  },
+  "trois-d": {
+    "fichier": "audio/demo/trois-d.wav",
+    "duree": 4.702,
+    "texte": "Ici, la 3D prend vie, image par image, directement dans le code."
+  },
+  "motion": {
+    "fichier": "audio/demo/motion.wav",
+    "duree": 4.934,
+    "texte": "Animations, transitions et effets cinéma : tout est généré par le code."
+  },
+  "outro": {
+    "fichier": "audio/demo/outro.wav",
+    "duree": 3.634,
+    "texte": "Exportée en MP4, prête pour votre iPhone. À vous de jouer !"
+  }
+}
