@@ -1,0 +1,20 @@
+{
+  "nom": "demo-vision06",
+  "titre": "VISION 06",
+  "sousTitre": "Le futur commence ici",
+  "voixOffTexte": "Bienvenue dans Vision zéro six. Ici, le code crée des mondes en trois dimensions. Vos photos deviennent des hologrammes. Et cette voix est générée en français, directement depuis votre iPhone.",
+  "moteurVoix": "piper",
+  "voixPiper": "fr_FR-siwis-medium",
+  "voixElevenLabs": "Xb7hH8MSUJpSbSDYk0k2",
+  "scenes": [
+    {"texte": "Des mondes 3D générés par le code"},
+    {"texte": "Vos photos en hologramme", "photo": "auto"},
+    {"texte": "Une voix off française synchronisée"}
+  ],
+  "outro": "Créé avec Claude Code",
+  "musique": null,
+  "volumeMusique": 0.25,
+  "dureeMinSecondes": 10,
+  "couleurPrimaire": "#00f0ff",
+  "couleurSecondaire": "#ff2bd6"
+}
