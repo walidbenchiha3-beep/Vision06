@@ -16,3 +16,7 @@ musique/*
 remotion/.props.json
 hyperframes/**/.hyperframes/
 hyperframes/**/renders/
+BanavFood-Cannes-Premium-3D/.hyperframes/
+BanavFood-Cannes-Premium-3D/renders/
+BanavFood-Cannes-Premium-3D/node_modules/
+BanavFood-Cannes-Premium-3D/audio/voix/test-*

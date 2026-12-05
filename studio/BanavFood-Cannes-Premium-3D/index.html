@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="lib/gsap.min.js"></script>
+    <script src="lib/three.min.js"></script>
+    <script src="assets/marque.js"></script>
+    <script src="lib/bf-core.js"></script>
+    <script src="lib/bf-commun.js"></script>
+    <script src="assets/geo/france.js"></script>
+    <script src="lib/bf-s1.js"></script>
+    <script src="lib/bf-s2.js"></script>
+    <script src="lib/bf-s3.js"></script>
+    <script src="lib/bf-s4.js"></script>
+    <script src="lib/bf-s5.js"></script>
+    <script src="lib/bf-s6.js"></script>
+    <script src="lib/bf-s7.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-500-normal.woff2") format("woff2"); font-weight: 500; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-600-normal.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
+      @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+      /* ===== textes publicitaires (zone sûre : x 195–885, y 288–1248) ===== */
+      .bloc { position: absolute; left: 195px; width: 690px; display: flex; flex-direction: column; align-items: center; text-align: center; pointer-events: none; }
+      .l { display: block; overflow: hidden; padding: 0.10em 0.08em 0.02em; line-height: 1.0; white-space: nowrap; }
+      .in { display: inline-block; will-change: transform; }
+      .ch { display: inline-block; will-change: transform; }
+      .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; text-shadow: 0 6px 34px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.5); }
+      .pf { font-family: "Playfair Display", serif; font-style: italic; font-weight: 800; color: #f5b841; text-shadow: 0 6px 30px rgba(0, 0, 0, 0.65), 0 2px 5px rgba(0, 0, 0, 0.5); }
+      .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: 0.32em; text-transform: uppercase; text-shadow: 0 3px 16px rgba(0, 0, 0, 0.7); }
+      .or { color: #f5b841; }
+      .filet { width: 520px; height: 3px; background: linear-gradient(90deg, rgba(245, 184, 65, 0), #f5b841 20%, #ffd98a 50%, #f5b841 80%, rgba(245, 184, 65, 0)); transform-origin: 50% 50%; box-shadow: 0 0 14px rgba(245, 184, 65, 0.55); }
+      .onde { position: absolute; left: 540px; top: 520px; width: 400px; height: 400px; margin: -200px 0 0 -200px; border-radius: 50%; border: 4px solid rgba(255, 196, 120, 0.9); box-shadow: 0 0 40px rgba(255, 140, 60, 0.6), inset 0 0 30px rgba(255, 140, 60, 0.4); }
+      .pastille { display: flex; align-items: center; gap: 22px; margin-top: 34px; padding: 22px 46px 22px 26px; border-radius: 999px; background: #fffc00; box-shadow: 0 14px 50px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(0, 0, 0, 0.25) inset; }
+      .pastille .fantome { width: 64px; height: 64px; border-radius: 50%; background: #0b0806; display: flex; align-items: center; justify-content: center; }
+      .pastille .fantome i { display: block; width: 30px; height: 34px; border-radius: 15px 15px 6px 6px; background: #fffc00; }
+      .pastille span { font-family: "Inter", sans-serif; font-weight: 800; font-size: 46px; color: #0b0806; white-space: nowrap; }
+      .pastille b { font-weight: 800; letter-spacing: 0.06em; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="46.6" data-fps="60" data-width="1080" data-height="1920">
+      <canvas id="gl" class="clip" data-start="0" data-duration="46.6" data-track-index="0" width="1080" height="1920"></canvas>
+
+      <!-- S1 · accroche puis marque -->
+      <div id="t1a" class="bloc clip" data-start="0" data-duration="2.15" data-track-index="1" style="top: 640px">
+        <div class="l an fit" data-max="200"><span class="in">Cannes,</span></div>
+        <div class="l an fit" data-max="130"><span class="in">vous êtes prêts&nbsp;?</span></div>
+      </div>
+      <div id="t1b" class="bloc clip" data-start="2.05" data-duration="2.95" data-track-index="1" style="top: 700px">
+        <div class="l an fit split" data-max="190"><span class="in">Banav Food</span></div>
+        <div class="filet" id="t1b-filet"></div>
+      </div>
+
+      <!-- S2 · spécialités lyonnaises -->
+      <div id="t2" class="bloc clip" data-start="7.75" data-duration="3.75" data-track-index="1" style="top: 300px">
+        <div class="l an fit split" data-max="130"><span class="in">Les spécialités</span></div>
+        <div class="l pf fit" data-max="140" id="t2-ly"><span class="in">lyonnaises</span></div>
+      </div>
+
+      <!-- S3 · nouveautés -->
+      <div id="t3" class="bloc clip" data-start="13.9" data-duration="2.95" data-track-index="1" style="top: 300px">
+        <div class="l an fit" data-max="120"><span class="in">De nombreuses</span></div>
+        <div class="l an or fit split" data-max="170"><span class="in">Nouveautés</span></div>
+      </div>
+
+      <!-- S4 · la pizza boisée -->
+      <div id="t4-onde" class="onde clip" data-start="21.45" data-duration="1.0" data-track-index="2"></div>
+      <div id="t4a" class="bloc clip" data-start="21.0" data-duration="2.95" data-track-index="1" style="top: 330px">
+        <div class="l ui fit" data-max="56"><span class="in">La pizza</span></div>
+        <div class="l an fit" data-max="240" id="t4a-bo"><span class="in">Boisée</span></div>
+      </div>
+      <div id="t4b" class="bloc clip" data-start="24.3" data-duration="2.75" data-track-index="1" style="top: 320px">
+        <div class="filet" id="t4b-f1"></div>
+        <div class="l an fit split" data-max="130"><span class="in">La spécialité</span></div>
+        <div class="l pf fit" data-max="100"><span class="in">à ne pas manquer</span></div>
+        <div class="filet" id="t4b-f2"></div>
+      </div>
+
+      <!-- S5 · et bien plus encore -->
+      <div id="t5" class="bloc clip" data-start="27.65" data-duration="5.6" data-track-index="1" style="top: 300px">
+        <div class="l an fit" data-max="140" style="overflow: visible"><span class="in mots">Et bien plus</span></div>
+        <div class="l pf fit" data-max="140"><span class="in">encore…</span></div>
+      </div>
+
+      <!-- S7 · signature -->
+      <div id="t7" class="bloc clip" data-start="42.1" data-duration="4.5" data-track-index="1" style="top: 296px">
+        <div class="l an fit split" data-max="170"><span class="in">Banav Food</span></div>
+        <div class="filet" id="t7-filet"></div>
+        <div class="l pf fit" data-max="76" style="margin-top: 14px"><span class="in">Les saveurs lyonnaises à Cannes</span></div>
+        <div class="pastille" id="t7-snap"><div class="fantome"><i></i></div><span>SNAPCHAT : <b>banavfood06</b></span></div>
+      </div>
+
+      <audio id="bande-son" src="audio/bande-son.wav" data-start="0" data-duration="46.6" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      // découpe des mots marqués .split en lettres (déterministe, avant la timeline)
+      document.querySelectorAll(".split .in").forEach((el) => {
+        el.innerHTML = [...el.textContent].map((c) => (c === " " ? "<span class=\"ch\">&nbsp;</span>" : `<span class="ch">${c}</span>`)).join("");
+      });
+      document.querySelectorAll(".mots").forEach((el) => {
+        el.innerHTML = el.textContent.split(" ").map((m) => `<span class="ch">${m}</span>`).join("<span class=\"ch\">&nbsp;</span>");
+      });
+      // ajuste chaque ligne à la largeur utile (690 px) une fois les polices chargées
+      const ajuster = () => document.querySelectorAll(".fit").forEach((l) => {
+        const max = +l.dataset.max; l.style.fontSize = max + "px";
+        const w = l.querySelector(".in").getBoundingClientRect().width;
+        if (w > 660) l.style.fontSize = Math.floor(max * 660 / w) + "px";
+      });
+
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.to({ v: 0 }, { v: 1, duration: 46.6, ease: "none" }, 0);
+      const q = (s) => document.querySelectorAll(s);
+      const sortie = (sel, a, d = 0.35) => tl.fromTo(sel, { opacity: 1, y: 0 }, { opacity: 0, y: -40, duration: d, ease: "power2.in", immediateRender: false }, a);
+
+      // S1 — « Cannes, » monte du masque, « vous êtes prêts ? » arrive en poussée
+      tl.fromTo("#t1a .l:nth-child(1) .in", { yPercent: 110 }, { yPercent: 0, duration: 0.6, ease: "expo.out" }, 0.12);
+      tl.fromTo("#t1a .l:nth-child(2) .in", { yPercent: 110, scale: 1.25 }, { yPercent: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 0.82);
+      tl.fromTo("#t1a", { scale: 1 }, { scale: 1.06, duration: 2.0, ease: "none" }, 0.1);
+      sortie("#t1a", 1.8, 0.3);
+      // marque : lettres qui se resserrent, filet d'or
+      tl.fromTo("#t1b .ch", { opacity: 0, scale: 0.4, y: 50 }, { opacity: 1, scale: 1, y: 0, duration: 0.55, ease: "back.out(1.8)", stagger: 0.035 }, 2.1);
+      tl.fromTo("#t1b-filet", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "expo.out" }, 2.35);
+      tl.fromTo("#t1b", { scale: 1 }, { scale: 1.05, duration: 2.6, ease: "none" }, 2.1);
+      sortie("#t1b", 4.6, 0.35);
+
+      // S2 — lettres qui convergent, « lyonnaises » révélé en balayage, pulsation sur le mot dit
+      tl.fromTo("#t2 .ch", { opacity: 0, x: (i, el, a) => (i - a.length / 2) * 26 }, { opacity: 1, x: 0, duration: 0.7, ease: "power3.out", stagger: 0.025 }, 7.8);
+      tl.fromTo("#t2-ly", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.8, ease: "power2.inOut" }, 8.2);
+      tl.fromTo("#t2-ly .in", { scale: 1 }, { scale: 1.1, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 10.7);
+      sortie("#t2", 11.15, 0.35);
+
+      // S3 — « de nombreuses » descend du masque, « nouveautés » éclate lettre par lettre
+      tl.fromTo("#t3 .l:nth-child(1) .in", { yPercent: -110 }, { yPercent: 0, duration: 0.55, ease: "expo.out" }, 13.92);
+      tl.fromTo("#t3 .ch", { opacity: 0, yPercent: 60, rotation: (i) => (i % 2 ? 8 : -8) }, { opacity: 1, yPercent: 0, rotation: 0, duration: 0.5, ease: "back.out(2.2)", stagger: 0.04 }, 14.5);
+      sortie("#t3", 16.5, 0.3);
+
+      // S4 — « la pizza » en interlettrage, « BOISÉE » claque avec une onde de choc
+      tl.fromTo("#t4a .l:nth-child(1) .in", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 21.05);
+      tl.fromTo("#t4a-bo .in", { scale: 2.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.42, ease: "power4.in" }, 21.12);
+      tl.fromTo("#t4a", { y: 0 }, { y: 10, duration: 0.08, ease: "power1.out", yoyo: true, repeat: 3 }, 21.54);
+      tl.fromTo("#t4-onde", { scale: 0.2, opacity: 0.9 }, { scale: 2.6, opacity: 0, duration: 0.9, ease: "expo.out" }, 21.5);
+      tl.fromTo("#t4a", { scale: 1 }, { scale: 1.04, duration: 2.2, ease: "none" }, 21.6);
+      sortie("#t4a", 23.6, 0.35);
+      // « la spécialité / à ne pas manquer » : filets qui s'ouvrent, lettres qui montent
+      tl.fromTo(["#t4b-f1", "#t4b-f2"], { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "expo.out", stagger: 0.1 }, 24.35);
+      tl.fromTo("#t4b .ch", { opacity: 0, yPercent: 100 }, { opacity: 1, yPercent: 0, duration: 0.5, ease: "power3.out", stagger: 0.03 }, 24.45);
+      tl.fromTo("#t4b .pf .in", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 24.95);
+      sortie("#t4b", 26.7, 0.35);
+
+      // S5 — mots qui basculent en 3D, « encore… » glisse
+      tl.fromTo("#t5 .mots .ch", { rotationX: -95, opacity: 0, transformPerspective: 600, transformOrigin: "50% 100%" }, { rotationX: 0, opacity: 1, duration: 0.7, ease: "back.out(1.6)", stagger: 0.12 }, 27.7);
+      tl.fromTo("#t5 .pf .in", { xPercent: -30, opacity: 0 }, { xPercent: 0, opacity: 1, duration: 0.8, ease: "expo.out" }, 28.3);
+      tl.fromTo("#t5", { y: 0 }, { y: -18, duration: 5, ease: "none" }, 28.0);
+      sortie("#t5", 32.9, 0.35);
+
+      // S7 — signature : marque, filet, promesse, pastille Snapchat
+      tl.fromTo("#t7 .ch", { opacity: 0, x: (i, el, a) => (i - a.length / 2) * 40, scale: 1.3 }, { opacity: 1, x: 0, scale: 1, duration: 0.8, ease: "expo.out", stagger: 0.02 }, 42.15);
+      tl.fromTo("#t7-filet", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "expo.out" }, 42.6);
+      tl.fromTo("#t7 .pf .in", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 43.2);
+      tl.fromTo("#t7-snap", { opacity: 0, scale: 0.6, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)" }, 43.95);
+      tl.fromTo("#t7-snap", { scale: 1 }, { scale: 1.04, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 45.2);
+
+      window.__timelines["main"] = tl;
+      BF.init(document.getElementById("gl"));
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["bf3d"] = BF.preparer().then(() => { ajuster(); BF.render(0); });
+      window.addEventListener("hf-seek", (e) => BF.render(e.detail.time));
+    </script>
+  </body>
+</html>
