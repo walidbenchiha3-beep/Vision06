@@ -1,0 +1,1028 @@
+{
+  "version": 1,
+  "historyId": "4cbf171b-5877-40cb-920c-2b676a1ba0d4",
+  "currentRevision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "assets/ecrans/accueil.jpg": {
+      "hash": "e37965a66681f59d138d57e2d05fd86c04749ac2d340a7d0e91b90a206167111",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e3/e37965a66681f59d138d57e2d05fd86c04749ac2d340a7d0e91b90a206167111"
+    },
+    "assets/ecrans/carte-chrome.png": {
+      "hash": "a08e4296baa093b6c3845897265ed998975030392bc661014bee3f8ff44e36b9",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a0/a08e4296baa093b6c3845897265ed998975030392bc661014bee3f8ff44e36b9"
+    },
+    "assets/ecrans/carte-long.jpg": {
+      "hash": "47580d6c461154d62191f4a814269b36ff806249a182bc71f2023ee81605d7dd",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/47/47580d6c461154d62191f4a814269b36ff806249a182bc71f2023ee81605d7dd"
+    },
+    "assets/ecrans/panier.jpg": {
+      "hash": "9ee3b1cb498560222fcb9050c6de5d2924e4207122c3fb7c85239cf92e8d3c74",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/9e/9ee3b1cb498560222fcb9050c6de5d2924e4207122c3fb7c85239cf92e8d3c74"
+    },
+    "assets/ecrans/perso-0.jpg": {
+      "hash": "e5042a83cd0f95ac2084c9a8107541cd3cb46cb9a604ae5f45f276c07ac886f1",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e5/e5042a83cd0f95ac2084c9a8107541cd3cb46cb9a604ae5f45f276c07ac886f1"
+    },
+    "assets/ecrans/perso-1.jpg": {
+      "hash": "42ee12fa63a79b0844f5a9dd0236d5f8e859f733d7d18f26bea47e0ce68b91cd",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/42/42ee12fa63a79b0844f5a9dd0236d5f8e859f733d7d18f26bea47e0ce68b91cd"
+    },
+    "assets/ecrans/perso-2.jpg": {
+      "hash": "753c99957258ae60807a0621e736972f410be04843475d285eb698ea71009415",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/75/753c99957258ae60807a0621e736972f410be04843475d285eb698ea71009415"
+    },
+    "assets/ecrans/perso-3.jpg": {
+      "hash": "2381154ed7d7824705acc4c881786f8f0af6ea550deaf074f02e120a666d7b20",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/23/2381154ed7d7824705acc4c881786f8f0af6ea550deaf074f02e120a666d7b20"
+    },
+    "assets/ecrans/perso-4.jpg": {
+      "hash": "02e375921d806688fa8257bbc5ee46f5976974d0b268fed40f6044584ff165ed",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/02/02e375921d806688fa8257bbc5ee46f5976974d0b268fed40f6044584ff165ed"
+    },
+    "assets/ecrans/perso-4d.jpg": {
+      "hash": "54e5f906b07d66223ba634366075d679584ebd89f706cfe6d3d4bc54349e2bac",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/54/54e5f906b07d66223ba634366075d679584ebd89f706cfe6d3d4bc54349e2bac"
+    },
+    "assets/ecrans/perso-5.jpg": {
+      "hash": "d23086771e761b6495ff76de9b52f193a1f10fdd1d028ad304cca0ca76541f26",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/d2/d23086771e761b6495ff76de9b52f193a1f10fdd1d028ad304cca0ca76541f26"
+    },
+    "assets/ecrans/perso-6.jpg": {
+      "hash": "bbe7dd77720fc7ed2b31df5dacd78fb8ad6b23bae1b3dae9e3121a9c061de177",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/bb/bbe7dd77720fc7ed2b31df5dacd78fb8ad6b23bae1b3dae9e3121a9c061de177"
+    },
+    "assets/ecrans/validation.jpg": {
+      "hash": "21b51e1698d737113e519dceffcb24f77209113b693fc68cd7853af88cda8a27",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/21/21b51e1698d737113e519dceffcb24f77209113b693fc68cd7853af88cda8a27"
+    },
+    "assets/ecrans/wa-0.jpg": {
+      "hash": "2e8b057af107c29c5c59a281d66925c82cf4d367e821964ae4bb4d910c39f5f3",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/2e/2e8b057af107c29c5c59a281d66925c82cf4d367e821964ae4bb4d910c39f5f3"
+    },
+    "assets/ecrans/wa-1.jpg": {
+      "hash": "dc5da9fde4e4ad3f0b18b978477fbd77ab3298641efe216751ec8c57a4cb698f",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/dc/dc5da9fde4e4ad3f0b18b978477fbd77ab3298641efe216751ec8c57a4cb698f"
+    },
+    "assets/ecrans/zones.json": {
+      "hash": "6a61e3ab6cf42bb1ffdc8326c42750f5e8400c651ab981e56ef125b24e521ec8",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/6a/6a61e3ab6cf42bb1ffdc8326c42750f5e8400c651ab981e56ef125b24e521ec8"
+    },
+    "assets/img/Anton-400-normal.woff2": {
+      "hash": "23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/23/23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09"
+    },
+    "assets/img/Inter-500-normal.woff2": {
+      "hash": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c9/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+    },
+    "assets/img/Inter-600-normal.woff2": {
+      "hash": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c9/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+    },
+    "assets/img/Inter-800-normal.woff2": {
+      "hash": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c9/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+    },
+    "assets/img/PlayfairDisplay-700-italic.woff2": {
+      "hash": "c68530044e7c4ce6cd3c1c239d0a93be71af53821574714f83e1380d8b393d14",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c6/c68530044e7c4ce6cd3c1c239d0a93be71af53821574714f83e1380d8b393d14"
+    },
+    "assets/img/PlayfairDisplay-800-italic.woff2": {
+      "hash": "c68530044e7c4ce6cd3c1c239d0a93be71af53821574714f83e1380d8b393d14",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c6/c68530044e7c4ce6cd3c1c239d0a93be71af53821574714f83e1380d8b393d14"
+    },
+    "assets/img/bokeh-0.png": {
+      "hash": "a3d4fec7d8385554a8406c6faea27ec7d3dbe67cc0b00c9ae1e8fa1f6ac11eaf",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a3/a3d4fec7d8385554a8406c6faea27ec7d3dbe67cc0b00c9ae1e8fa1f6ac11eaf"
+    },
+    "assets/img/bokeh-1.png": {
+      "hash": "4afc64667824590546773f6befebf7e29b39358bb9569b8b9763b528250ea860",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/4a/4afc64667824590546773f6befebf7e29b39358bb9569b8b9763b528250ea860"
+    },
+    "assets/img/chicken-beef.jpg": {
+      "hash": "83abb4dfeb8254c6c8446d5ddc838b889f9e67a9f1b0b31cde29a809f17a03be",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/83/83abb4dfeb8254c6c8446d5ddc838b889f9e67a9f1b0b31cde29a809f17a03be"
+    },
+    "assets/img/chicken-pane.png": {
+      "hash": "b454d84f008cccdc0ff516157724cc0cee97688c0d34ad7a5caed82d5d6cf8db",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/b4/b454d84f008cccdc0ff516157724cc0cee97688c0d34ad7a5caed82d5d6cf8db"
+    },
+    "assets/img/cordon-bleu.png": {
+      "hash": "301e32b7188dcd8717c00ce42a5aa779b19a862991107f1404a39b51738979c2",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/30/301e32b7188dcd8717c00ce42a5aa779b19a862991107f1404a39b51738979c2"
+    },
+    "assets/img/escalope.png": {
+      "hash": "55802722a9649d85326d9a3a305411dce7e4310e664a49787f6a82649225ff7a",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/55/55802722a9649d85326d9a3a305411dce7e4310e664a49787f6a82649225ff7a"
+    },
+    "assets/img/geant.jpg": {
+      "hash": "ff2b840d4ff8f3a060a1025b4528296648805b8141857d942c7fae19ed1e89cd",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ff/ff2b840d4ff8f3a060a1025b4528296648805b8141857d942c7fae19ed1e89cd"
+    },
+    "assets/img/grain.png": {
+      "hash": "5f3ea5143992394c3193b43aa42ab18949337e6cc46869704d002bf8ea0c73a8",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/5f/5f3ea5143992394c3193b43aa42ab18949337e6cc46869704d002bf8ea0c73a8"
+    },
+    "assets/img/gratin.jpg": {
+      "hash": "e3758d3da6cf773872d288a6fb6838b80d704d36f7c18fb4e5c050997f199622",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e3/e3758d3da6cf773872d288a6fb6838b80d704d36f7c18fb4e5c050997f199622"
+    },
+    "assets/img/logo-banav-food-carre.png": {
+      "hash": "d3ce90841f87eb704d43a2e5721064af910ae85dc73a6fd470468daa1f4f2fbe",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/d3/d3ce90841f87eb704d43a2e5721064af910ae85dc73a6fd470468daa1f4f2fbe"
+    },
+    "assets/img/nuggets.png": {
+      "hash": "94e7bf0cdead5e150199f103c13fb7aa762ba12785e24bbecf7a21fa8c1f2b7d",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/94/94e7bf0cdead5e150199f103c13fb7aa762ba12785e24bbecf7a21fa8c1f2b7d"
+    },
+    "assets/img/pizza-dessus.jpg": {
+      "hash": "9bccbedfd40e165d783155b41cc3134fee3838db169694c4a4ebebc309968fd0",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/9b/9bccbedfd40e165d783155b41cc3134fee3838db169694c4a4ebebc309968fd0"
+    },
+    "assets/img/smash-americain.png": {
+      "hash": "8e643c67d2537944006ea618e32ab48b719104528457b228e338b5ff2005e770",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/8e/8e643c67d2537944006ea618e32ab48b719104528457b228e338b5ff2005e770"
+    },
+    "assets/img/smash-classic.png": {
+      "hash": "4959ec7e8d04abfa037ae44a2acc2cdddd4dadf5bd813e56484e01555beef6c7",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/49/4959ec7e8d04abfa037ae44a2acc2cdddd4dadf5bd813e56484e01555beef6c7"
+    },
+    "assets/img/smash-double.png": {
+      "hash": "7fb193a8707b84f69ad4e03289e6829fa42d656321c24f0292c876f68c7718f5",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/7f/7fb193a8707b84f69ad4e03289e6829fa42d656321c24f0292c876f68c7718f5"
+    },
+    "assets/img/smash-honey.png": {
+      "hash": "f80e2ef75e3da5591231d408539b46e213c12a37e4109990d73c8c31dac74dd6",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/f8/f80e2ef75e3da5591231d408539b46e213c12a37e4109990d73c8c31dac74dd6"
+    },
+    "assets/img/tacos.png": {
+      "hash": "a4cf017d935e55d2bf9057dd6674ca0ca4c4325257dec0c3ba82297ad0d66f7a",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a4/a4cf017d935e55d2bf9057dd6674ca0ca4c4325257dec0c3ba82297ad0d66f7a"
+    },
+    "assets/img/tenders.png": {
+      "hash": "3c3beb18e8430227e799d59753ed8e244a1480460d7f248e23c70cd885bef46e",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/3c/3c3beb18e8430227e799d59753ed8e244a1480460d7f248e23c70cd885bef46e"
+    },
+    "assets/img/triple-cheese.jpg": {
+      "hash": "7dbe366ba1afd390be2756ec98c756d6c7cd002b45d4003ba0ce400baf107cf5",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/7d/7dbe366ba1afd390be2756ec98c756d6c7cd002b45d4003ba0ce400baf107cf5"
+    },
+    "assets/img/vapeur-0.png": {
+      "hash": "294e30fcde946c16a8cbaec4f6ad2c76bf8889057f19b88c9b770acd0daacac3",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/29/294e30fcde946c16a8cbaec4f6ad2c76bf8889057f19b88c9b770acd0daacac3"
+    },
+    "assets/img/viande-hachee.png": {
+      "hash": "b6b574de13c35300025eb02504901b2dbcd302f013f134dcaa1a5d41402099b7",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/b6/b6b574de13c35300025eb02504901b2dbcd302f013f134dcaa1a5d41402099b7"
+    },
+    "audio/cues.json": {
+      "hash": "0376886ed9c9d8d0ef1598900d0b387e27a14b5c9103f29b6462a8ee6a4db58f",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/03/0376886ed9c9d8d0ef1598900d0b387e27a14b5c9103f29b6462a8ee6a4db58f"
+    },
+    "audio/montage.json": {
+      "hash": "d4485b1a1077dbbda8565944f02d480cc46daed9ce823ae3286e7367539011cf",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/d4/d4485b1a1077dbbda8565944f02d480cc46daed9ce823ae3286e7367539011cf"
+    },
+    "audio/voix/durees.json": {
+      "hash": "11cba824dc261e5c432c79614a869e5ea24a16531427f02c437dfb663b5bd919",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/11/11cba824dc261e5c432c79614a869e5ea24a16531427f02c437dfb663b5bd919"
+    },
+    "audio/voix/mots.json": {
+      "hash": "1d7e68a2634d039a64a9e0cdfabe62a1f0949026755c91bf1b8d78fe6b85ab5b",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/1d/1d7e68a2634d039a64a9e0cdfabe62a1f0949026755c91bf1b8d78fe6b85ab5b"
+    },
+    "audio/voix/s1.wav": {
+      "hash": "9d34ab50e388f9801a88134771eb0665f6807ce97842b3cd70ff91469db80055",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/9d/9d34ab50e388f9801a88134771eb0665f6807ce97842b3cd70ff91469db80055"
+    },
+    "audio/voix/s2.wav": {
+      "hash": "0a7784c2422a30c05623f67e5300c5098e599ceccbd9ba2488725edc703653f7",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/0a/0a7784c2422a30c05623f67e5300c5098e599ceccbd9ba2488725edc703653f7"
+    },
+    "audio/voix/s3.wav": {
+      "hash": "e0e5e084eafe88f6f98dc11494964a3cae710a798a8f6a24d1c76e3dfa339aeb",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e0/e0e5e084eafe88f6f98dc11494964a3cae710a798a8f6a24d1c76e3dfa339aeb"
+    },
+    "audio/voix/s4.wav": {
+      "hash": "d0e816fb5bdb672fd664ad81f93664a17e21de33626561212baa18c63d2722e1",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/d0/d0e816fb5bdb672fd664ad81f93664a17e21de33626561212baa18c63d2722e1"
+    },
+    "audio/voix/voix.mp3": {
+      "hash": "b0d98ef12352169b612878cf8f33c725ef503cd8f2a658eab240378043b88c0c",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/b0/b0d98ef12352169b612878cf8f33c725ef503cd8f2a658eab240378043b88c0c"
+    },
+    "compositions/habillage.html": {
+      "hash": "5bb4c818b433507650c37943f420f25f85c387b5fb82159d4539d2313014c7e7",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/5b/5bb4c818b433507650c37943f420f25f85c387b5fb82159d4539d2313014c7e7"
+    },
+    "compositions/scene-1.html": {
+      "hash": "a760c9116b8bb2ca86559d01cbcde46a5f92f7aed508ecc8b2758702afe1ab87",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a7/a760c9116b8bb2ca86559d01cbcde46a5f92f7aed508ecc8b2758702afe1ab87"
+    },
+    "compositions/scene-2.html": {
+      "hash": "35360b2c480a5ad64740a2bc3798724112d6f257590342e49812cdc4ee513b50",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/35/35360b2c480a5ad64740a2bc3798724112d6f257590342e49812cdc4ee513b50"
+    },
+    "compositions/scene-3.html": {
+      "hash": "c547311c299c3d3482a471656b54489db81efb71db0183c03391a6d4463d2a55",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c5/c547311c299c3d3482a471656b54489db81efb71db0183c03391a6d4463d2a55"
+    },
+    "compositions/scene-4.html": {
+      "hash": "ec6293f5c6d58a7d50d24a128471ae48f82b2c327872809eadc32b0cb91d4ffe",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ec/ec6293f5c6d58a7d50d24a128471ae48f82b2c327872809eadc32b0cb91d4ffe"
+    },
+    "compositions/scene-5.html": {
+      "hash": "e5df316773b7ff409ee6cedd82c55450caa920c508b1ceb4b325565c118aee8d",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e5/e5df316773b7ff409ee6cedd82c55450caa920c508b1ceb4b325565c118aee8d"
+    },
+    "compositions/scene-6.html": {
+      "hash": "c41cf0ddee3501cb69d98613c03b10796dc11cad234deb09a3f64c3067995325",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c4/c41cf0ddee3501cb69d98613c03b10796dc11cad234deb09a3f64c3067995325"
+    },
+    "hyperframes.json": {
+      "hash": "e3482479a509c30ea36cc4251a9bdcc286ce656f08471ba1015ca5bb212fd306",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e3/e3482479a509c30ea36cc4251a9bdcc286ce656f08471ba1015ca5bb212fd306"
+    },
+    "index.html": {
+      "hash": "55eca823f89d829b7511062eb9a71542b705e1713c4e362f32ab69ca304a128b",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/55/55eca823f89d829b7511062eb9a71542b705e1713c4e362f32ab69ca304a128b"
+    },
+    "lib/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "meta.json": {
+      "hash": "bdc79ee08a847f0bc750a0b1afb1a963b84987e3bd1115865030973e1f67c955",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/bd/bdc79ee08a847f0bc750a0b1afb1a963b84987e3bd1115865030973e1f67c955"
+    },
+    "package.json": {
+      "hash": "5da7c04bbae7f4e5934bc4d7d1644d93fc9c113462904b288245877bd2eab98b",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/5d/5da7c04bbae7f4e5934bc4d7d1644d93fc9c113462904b288245877bd2eab98b"
+    },
+    "scripts/capture.cjs": {
+      "hash": "41fbfcad2cba716baea50ad8b1129c06e4f6db40efee30132e837baac853ff2a",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/41/41fbfcad2cba716baea50ad8b1129c06e4f6db40efee30132e837baac853ff2a"
+    },
+    "scripts/construire.py": {
+      "hash": "7ddb4d4f4abfa1234e7061f0fd5dc77e77a439f1d3193defd615d4c8a175f1c9",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/7d/7ddb4d4f4abfa1234e7061f0fd5dc77e77a439f1d3193defd615d4c8a175f1c9"
+    },
+    "scripts/ecrans.py": {
+      "hash": "a51b904e076049d0612c206b3718f85733090dd4d23bccaa5435296132c9b889",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a5/a51b904e076049d0612c206b3718f85733090dd4d23bccaa5435296132c9b889"
+    },
+    "scripts/mixage.py": {
+      "hash": "c0ca5451032c005ecbfbef1e19598d2b136b4df6deb54a75a19e40a51329732e",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c0/c0ca5451032c005ecbfbef1e19598d2b136b4df6deb54a75a19e40a51329732e"
+    },
+    "scripts/mots.py": {
+      "hash": "55792baeae15f89ff69d655bd62efdf3d8e099de6db4a78afe2188979e966d21",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/55/55792baeae15f89ff69d655bd62efdf3d8e099de6db4a78afe2188979e966d21"
+    },
+    "scripts/sfx.py": {
+      "hash": "40da61df3567d08b85493f22019a1e070df58184673682b166ab584eaf9574e1",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/40/40da61df3567d08b85493f22019a1e070df58184673682b166ab584eaf9574e1"
+    },
+    "scripts/voix.py": {
+      "hash": "c2c44cbb3d1747eae98a3f7b9dd4de854f76e437a5d71fc014bd53414ca6b317",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c2/c2c44cbb3d1747eae98a3f7b9dd4de854f76e437a5d71fc014bd53414ca6b317"
+    },
+    "assets/img/logo-banav-food.png": {
+      "hash": "087d48c0e5b93ff18b614ca4d696fb2b4e87f4f1dd149476a838d8b76be82cc3",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/08/087d48c0e5b93ff18b614ca4d696fb2b4e87f4f1dd149476a838d8b76be82cc3"
+    },
+    "assets/img/pizza-macro.jpg": {
+      "hash": "22b59ad75e662495e0c0a0e6d3d647252fc8e03a094448fe25ce57c14ccb031d",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/22/22b59ad75e662495e0c0a0e6d3d647252fc8e03a094448fe25ce57c14ccb031d"
+    },
+    "audio/bande-son.wav": {
+      "hash": "a6372162eaa354024753545d930700446dcaa40e0d32f2c462e3fc5f321706f2",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a6/a6372162eaa354024753545d930700446dcaa40e0d32f2c462e3fc5f321706f2"
+    },
+    "audio/sfx/sfx.wav": {
+      "hash": "39e014be5fcef4f57081f4ee5928e6f4069a11d006b16bdf7858f785d1018002",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/39/39e014be5fcef4f57081f4ee5928e6f4069a11d006b16bdf7858f785d1018002"
+    },
+    "audio/voix/s5.wav": {
+      "hash": "7279176a78f842306aa676580e71d3aa16cbfa8f057bd28dca2580ba20aad114",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/72/7279176a78f842306aa676580e71d3aa16cbfa8f057bd28dca2580ba20aad114"
+    },
+    "audio/voix/voix.wav": {
+      "hash": "29ed1f29db13fd1925a8e29a445b2a3ea49e5c1cedf6dd9e1de1d8defaec6a6b",
+      "content": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/29/29ed1f29db13fd1925a8e29a445b2a3ea49e5c1cedf6dd9e1de1d8defaec6a6b"
+    }
+  },
+  "revisions": {
+    "3a6f00fc-2894-4fea-8119-6a97efdd97f7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796583866388,
+      "endedAt": 1796583866407,
+      "files": {
+        "compositions/scene-1.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/20/2025a3ef3f129d2290b0b7e3cb5537709ab04da715b700480cf54facc8c05d07",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ef/efb9ab182755b18ba6905ff291550df7450c2c97aacdd1017496d4d67ccfdf33"
+        },
+        "compositions/scene-2.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/b5/b507c42c3b1bd3d0035d099f5cbe2a945e99d8591f5c6d16473f0a2cc80979bd",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/31/31e6563db51b324e7afcf25c06f2d5230f5d5edfc82554a9991ad11cd844ba51"
+        },
+        "compositions/scene-3.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/61/612b34655b8e2a4cd51bcffc978641937938a43680a3c6a1f32f45cc14be0813",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c5/c547311c299c3d3482a471656b54489db81efb71db0183c03391a6d4463d2a55"
+        },
+        "compositions/scene-4.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/79/7952f07dec3a68454c08622764bcc20fd6ff3f863c3a025aa9b01bea4f7fe412",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/85/85c33afaca53d8cd342b25a26cc6fb45eaadca15a3caede6ee128a2eee02618b"
+        },
+        "compositions/scene-5.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/88/88b177cee0ac41ac1da060919f58e2d547d0e727d28708381cccba5d0d33ffbd",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/10/10f0db1a19fe69fdd1ff8daf8658727d495c9dc4f7151b0f605302a04a625a0a"
+        },
+        "compositions/scene-6.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/cb/cbfd434020b1ceb02b4fe300dc46bebec75f0d7b58d7d7ae04f2d9b3a4e79e74",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/cf/cf883a678f46df4cdb5ecf9b87b75882da0c6318f2d2180a6693cec05cec1cfd"
+        },
+        "scripts/construire.py": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/71/71d6c6c24474ebcd14c0d2e7238c5120c644c5727b1f429b1a50c488f2a90a02",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ac/acd2a4a2e2a20462fa877e9f17a7951e2b9895b6f859ca8027ec13785939cd1c"
+        }
+      }
+    },
+    "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796583894127,
+      "endedAt": 1796583894146,
+      "files": {
+        "compositions/scene-1.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ef/efb9ab182755b18ba6905ff291550df7450c2c97aacdd1017496d4d67ccfdf33",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/a7/a760c9116b8bb2ca86559d01cbcde46a5f92f7aed508ecc8b2758702afe1ab87"
+        },
+        "compositions/scene-2.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/31/31e6563db51b324e7afcf25c06f2d5230f5d5edfc82554a9991ad11cd844ba51",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/49/49af2c4a7ee86a068cbbe710455cd0f9dd2dc2b8f13c2ca0031f2484bfd30f79"
+        },
+        "compositions/scene-4.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/85/85c33afaca53d8cd342b25a26cc6fb45eaadca15a3caede6ee128a2eee02618b",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ec/ec6293f5c6d58a7d50d24a128471ae48f82b2c327872809eadc32b0cb91d4ffe"
+        },
+        "compositions/scene-5.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/10/10f0db1a19fe69fdd1ff8daf8658727d495c9dc4f7151b0f605302a04a625a0a",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/e5/e5df316773b7ff409ee6cedd82c55450caa920c508b1ceb4b325565c118aee8d"
+        },
+        "compositions/scene-6.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/cf/cf883a678f46df4cdb5ecf9b87b75882da0c6318f2d2180a6693cec05cec1cfd",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/c4/c41cf0ddee3501cb69d98613c03b10796dc11cad234deb09a3f64c3067995325"
+        },
+        "scripts/construire.py": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/ac/acd2a4a2e2a20462fa877e9f17a7951e2b9895b6f859ca8027ec13785939cd1c",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/46/46003c09d9547f945e160f0263caa1cf72b114fa28b322fcd1ba09f24c30f07f"
+        }
+      }
+    },
+    "555b1436-a5e6-4678-ad05-a2bd38d63acd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796583965366,
+      "endedAt": 1796583965383,
+      "files": {
+        "compositions/scene-2.html": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/49/49af2c4a7ee86a068cbbe710455cd0f9dd2dc2b8f13c2ca0031f2484bfd30f79",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/35/35360b2c480a5ad64740a2bc3798724112d6f257590342e49812cdc4ee513b50"
+        },
+        "scripts/construire.py": {
+          "before": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/46/46003c09d9547f945e160f0263caa1cf72b114fa28b322fcd1ba09f24c30f07f",
+          "after": "/root/.cache/hyperframes/history/4cbf171b-5877-40cb-920c-2b676a1ba0d4/blobs/7d/7ddb4d4f4abfa1234e7061f0fd5dc77e77a439f1d3193defd615d4c8a175f1c9"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+      "id": "b9cb7f96-4ba7-417a-9b3f-9ea3fad2f687"
+    },
+    "revisions": {
+      "3a6f00fc-2894-4fea-8119-6a97efdd97f7": [
+        {
+          "id": "ed54d40f-4d29-4d3e-99b6-dd8bb0d8d7e4",
+          "scope": "project",
+          "report": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/checks/ed54d40f-4d29-4d3e-99b6-dd8bb0d8d7e4.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796583881932,
+          "contentHash": "62f1ae1b60b646dfe575ebd6a4dcee6c7b7ca6c8be3b84b070bd21910032a7a9",
+          "revision": "3a6f00fc-2894-4fea-8119-6a97efdd97f7",
+          "inputFingerprint": "185dade015025b6780324ce7b3e743ade2d8c57feb2a650b211a030bb827e69e",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4": [
+        {
+          "id": "5021053a-271f-483e-b5e5-e279d65bbeed",
+          "scope": "project",
+          "report": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/checks/5021053a-271f-483e-b5e5-e279d65bbeed.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796583909885,
+          "contentHash": "2114ea550d177438ef9fa7fe65abcdc98e146543f8bc825ce87dcf4052f9eb65",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "555b1436-a5e6-4678-ad05-a2bd38d63acd": [
+        {
+          "id": "b9cb7f96-4ba7-417a-9b3f-9ea3fad2f687",
+          "scope": "project",
+          "report": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/checks/b9cb7f96-4ba7-417a-9b3f-9ea3fad2f687.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796583981359,
+          "contentHash": "9b1b5e66a68cb4954f53a31f93eaea02f52ba9c3764b50fee0bccdd103188cc4",
+          "revision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+          "inputFingerprint": "f360226415175df9fc6e584bf073ac18222ea5edcaf06aebeee67e5a793b74cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "49f8929b-35a2-43f9-807d-cc4bb7688137",
+        "scope": "project",
+        "report": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/checks/49f8929b-35a2-43f9-807d-cc4bb7688137.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796583796814,
+        "contentHash": "44bdb5ab1eaf5e447850d549ce77db8ebf3e2626a79ae4679858684d28af493a",
+        "revision": null,
+        "inputFingerprint": "7ef62329739974f37fe9759cd5b3af4cff3b872ed72867a31e3c7224f0e30a25",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+      "id": "f95f3a1e-c0ca-4065-a9ce-dff0e6ca2a87-1"
+    },
+    "revisions": {
+      "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4": [
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-0",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934429,
+          "contentHash": "cea60994200a79a9abce30804adacabea1a07ab9f1eb511bf83376897d663763",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-1",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-01-at-1.8s.png",
+          "time": 1.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934429,
+          "contentHash": "6b3ed4cb771ccf7e8f7fc3d58461db5c0a54726bab059c8ad3ad4a3b69a7c187",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-2",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-02-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934429,
+          "contentHash": "dfc4fc1c518bcf03c06cc2ccb3b8af7b9a43c3fef84a2169cd767643b552ce96",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-3",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-03-at-5.2s.png",
+          "time": 5.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934429,
+          "contentHash": "7f6b88386ace5e13877fc0682d80fe58d1d347f27ae9f750a40f957ca9c64f78",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-4",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-04-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "abef9155ce41c15aca3d66aeff90b522ad23df5959930a5c37841e0218418b0a",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-5",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-05-at-9.8s.png",
+          "time": 9.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "54152184eddabf6e7b6c06739bfcfa0a16cf2c168ba3361622301b1764946755",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-6",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-06-at-11.2s.png",
+          "time": 11.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "2a5a82f121bae8687124ae8e78a5267661612a1e99c16a20723939f605ed0f39",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-7",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-07-at-13.3s.png",
+          "time": 13.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "0ce5cd332601207469f92206eae523c85fa6cf13f9e0b90ed2609ff3b0e65648",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-8",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-08-at-15.3s.png",
+          "time": 15.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "5583c97bd7c3977a0e5cd14ec826cc1e1f4f96b00c2f2a24546a5478cf052509",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-9",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-09-at-16.6s.png",
+          "time": 16.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "7f4f068f56e5dde0c43e3510626add4068d45f1c1ac4096406dd29315ea6cc2b",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-10",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-10-at-17.9s.png",
+          "time": 17.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "8eec6e73e7b8e4dcc5c539ee65a08e0bc31a14830af83d895c5260bb0d48b89c",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-11",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-11-at-19.7s.png",
+          "time": 19.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "192c39e5f167b718f7fc3c0fb03a8df7f5b88f8e6d1624e7ead1746ebacfe333",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-12",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-12-at-21s.png",
+          "time": 21,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "5a6ff5001c115b163edb23e7d5111f76976b8b8294dc4556de1a1aa4daba4bdd",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-13",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-13-at-22.2s.png",
+          "time": 22.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "f56023bb4c7455a240c82ed02996e60e88b8e8c2dc5f05950a058c018a357561",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-14",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-14-at-23.3s.png",
+          "time": 23.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "1977704e1150e46691bbe35249d40c64f9becc1ded5cd04fb6715891b062445f",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-15",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-15-at-25.2s.png",
+          "time": 25.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "da67c53ad3fa98d877a582ac9f47f159adc30be5a4fb27bb586cee96c18e81e4",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-16",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-16-at-26.6s.png",
+          "time": 26.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "956f815a7793fb8027fc23ac70f70cd35fe5ff902b830ef5bb90767cd6a5cfba",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-17",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-17-at-28.5s.png",
+          "time": 28.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "1f1be0395bc924646767134b566d2be9be45c3386e913c8159cd122cd50db6f7",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-18",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-18-at-29.8s.png",
+          "time": 29.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934430,
+          "contentHash": "b2bf18e0dd698963bc621e6cc376079cba0a3bcd62464e5330c7414df1b2d280",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6462bf32-b193-401e-a55c-8605e2397b07-19",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/fed1cfb7-58e9-405e-b654-e0a67add0591/frame-19-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583934431,
+          "contentHash": "fa482b7d925f307d0d0ab4af10a9b3b3342169b141a2d8df6c461beb18fc5973",
+          "revision": "dcf2be96-8ff1-403c-87f2-4b3e5a2d7aa4",
+          "inputFingerprint": "dcbaeeebd3c95fe57b016490144d0bd44769cc34d7b4a44b75d9f8194ee9dc4b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "555b1436-a5e6-4678-ad05-a2bd38d63acd": [
+        {
+          "scope": "full",
+          "id": "f95f3a1e-c0ca-4065-a9ce-dff0e6ca2a87-0",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/a558283a-e697-435e-822e-592e5dc46bc4/frame-00-at-7.5s.png",
+          "time": 7.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583988839,
+          "contentHash": "871ff565e8c7f19aefd41eac64be37ce0b73f34aabc24c1b0a67bd0883c6b825",
+          "revision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+          "inputFingerprint": "f360226415175df9fc6e584bf073ac18222ea5edcaf06aebeee67e5a793b74cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f95f3a1e-c0ca-4065-a9ce-dff0e6ca2a87-1",
+          "image": "/home/user/Vision06/studio/BanavFood-Launch-Premium/.hyperframes/artifacts/snapshots/a558283a-e697-435e-822e-592e5dc46bc4/frame-01-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796583988839,
+          "contentHash": "fa482b7d925f307d0d0ab4af10a9b3b3342169b141a2d8df6c461beb18fc5973",
+          "revision": "555b1436-a5e6-4678-ad05-a2bd38d63acd",
+          "inputFingerprint": "f360226415175df9fc6e584bf073ac18222ea5edcaf06aebeee67e5a793b74cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

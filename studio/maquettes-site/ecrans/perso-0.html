@@ -1,0 +1,116 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../img/Anton-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(../img/Inter-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../img/Inter-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(../img/Inter-800-normal.woff2)}
+@font-face{font-family:Playfair;font-style:italic;font-weight:700;src:url(../img/PlayfairDisplay-700-italic.woff2)}
+@font-face{font-family:Playfair;font-style:italic;font-weight:800;src:url(../img/PlayfairDisplay-800-italic.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--r:#e3262b;--r2:#ff4a3d;--j:#f7c21a;--c:#fff4e6;--bg:#0d0807;--card:#1a1311;--ln:rgba(255,244,230,.09);--mu:rgba(255,244,230,.55)}
+html,body{width:1200px;height:1500px;background:#070404;overflow:hidden;font-family:Inter,sans-serif;color:var(--c)}
+.stage{position:absolute;inset:0;overflow:hidden;
+ background:radial-gradient(700px 600px at 62% 48%,rgba(227,38,43,.30),transparent 70%),
+  radial-gradient(500px 420px at 22% 86%,rgba(247,194,26,.13),transparent 70%),
+  radial-gradient(900px 700px at 50% 0%,#1d0f0c,#070404 70%)}
+.stage:before{content:"";position:absolute;inset:-100px;background:url(../img/bokeh-1.png) center/1500px auto;opacity:.33;filter:blur(2px)}
+.stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.entete{position:absolute;left:70px;right:70px;top:54px;display:flex;align-items:center;justify-content:space-between;z-index:5}
+.marque{display:flex;align-items:center;gap:18px}
+.marque img{height:78px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.marque b{font-family:Anton;font-size:30px;letter-spacing:.04em;display:block;font-weight:400}
+.marque span{white-space:nowrap;font-size:15px;color:var(--mu);letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.etape{text-align:right}
+.etape i{font-family:Playfair;font-size:44px;color:var(--j);display:block;line-height:1}
+.etape span{font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:var(--mu);font-weight:600}
+.pied{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,244,230,.42);font-weight:600;z-index:5}
+/* téléphone */
+.scene{position:absolute;left:50%;top:150px;width:418px;height:872px;margin-left:-209px;zoom:1.36;perspective:2200px;z-index:3}
+.tel{position:absolute;inset:0;border-radius:66px;transform:rotateY(-11deg) rotateX(3deg) rotateZ(1.2deg);transform-style:preserve-3d;
+ background:linear-gradient(135deg,#6b625c,#2b2522 18%,#141110 50%,#3a332f 82%,#7a706a);padding:12px;
+ box-shadow:0 0 0 1.5px #000 inset,0 0 0 3px #4a423d inset,40px 60px 90px rgba(0,0,0,.75),12px 18px 30px rgba(0,0,0,.6),-1px -1px 0 rgba(255,255,255,.18)}
+.tel:before{content:"";position:absolute;right:-4px;top:200px;width:5px;height:96px;border-radius:3px;background:linear-gradient(90deg,#2a2421,#6f6660)}
+.tel:after{content:"";position:absolute;left:-4px;top:170px;width:5px;height:60px;border-radius:3px;background:linear-gradient(90deg,#6f6660,#2a2421);box-shadow:0 90px 0 #3d3531}
+.ecran{position:relative;width:394px;height:848px;border-radius:55px;overflow:hidden;background:var(--bg);font-size:14px}
+.reflet{position:absolute;inset:0;border-radius:55px;pointer-events:none;z-index:50;
+ background:linear-gradient(118deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 28%,transparent 42%)}
+.ilot{position:absolute;left:50%;top:11px;width:122px;height:36px;margin-left:-61px;background:#000;border-radius:20px;z-index:40}
+.statut{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:4px 30px 0 40px;font-weight:600;font-size:16px;z-index:30}
+.statut svg{height:13px;margin-left:6px}
+.indic{position:absolute;left:50%;bottom:8px;width:136px;height:5px;margin-left:-68px;border-radius:3px;background:rgba(255,244,230,.85);z-index:40}
+.sol{position:absolute;left:50%;top:1330px;width:760px;height:90px;margin-left:-380px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),transparent);filter:blur(6px);z-index:2}
+/* éléments d'interface */
+.pad{padding:0 20px}
+.an{font-family:Anton;font-weight:400;letter-spacing:.01em}
+.pf{font-family:Playfair;font-style:italic}
+.mu{color:var(--mu)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:18px;font-weight:800;font-size:16px;letter-spacing:.01em;
+ background:linear-gradient(180deg,#ff4b3e,#d8191f);box-shadow:0 12px 28px rgba(227,38,43,.45),0 1px 0 rgba(255,255,255,.35) inset;color:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:16px;background:rgba(255,244,230,.07);border:1px solid var(--ln);font-size:12.5px;font-weight:600;white-space:nowrap}
+.chip.on{background:rgba(227,38,43,.16);border-color:rgba(255,74,61,.75);color:#fff}
+.chip.on:before{content:"✓";font-weight:800;color:var(--r2)}
+.carte{background:linear-gradient(180deg,#1e1613,#160f0d);border:1px solid var(--ln);border-radius:22px}
+.titre-sec{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 10px}
+.titre-sec b{font-size:17px;font-weight:800}
+.titre-sec span{font-size:12px;color:var(--j);font-weight:600}
+.nav{position:absolute;left:14px;right:14px;bottom:22px;height:66px;border-radius:26px;display:flex;justify-content:space-around;align-items:center;z-index:35;
+ background:rgba(30,22,19,.78);backdrop-filter:blur(18px);border:1px solid rgba(255,244,230,.1);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;color:var(--mu);position:relative}
+.nav div.on{color:var(--j)}
+.nav svg{width:23px;height:23px}
+.badge{position:absolute;top:-5px;right:2px;min-width:17px;height:17px;border-radius:9px;background:var(--r);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.rond{width:42px;height:42px;border-radius:21px;background:rgba(255,244,230,.08);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;position:relative}
+.rond svg{width:20px;height:20px}
+.prix{font-family:Anton;font-size:19px;color:var(--j);letter-spacing:.02em}
+.plus{width:34px;height:34px;border-radius:12px;background:var(--r);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;box-shadow:0 6px 14px rgba(227,38,43,.45)}
+/* objets flottants hors écran */
+.flot{position:absolute;z-index:4}
+.ombre-flot{filter:drop-shadow(0 30px 40px rgba(0,0,0,.7)) drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.verre{background:rgba(32,23,20,.72);backdrop-filter:blur(16px);border:1px solid rgba(255,244,230,.14);border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+
+html,body{width:394px;height:848px;background:transparent} .ecran{border-radius:0;height:848px;background:var(--bg)}</style></head>
+<body><div class="ecran"><div class="statut"><span>21:30</span><span style="display:flex;align-items:center"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff4e6"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="#fff4e6"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#fff4e6"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff4e6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5l2.4-3a3.4 3.4 0 0 0-4.8 0zM3.2 6a6.8 6.8 0 0 1 9.6 0l1.5-1.7a9.2 9.2 0 0 0-12.6 0zM.3 2.8a11 11 0 0 1 15.4 0L16 2.5V2.4A13 13 0 0 0 0 2.4z" fill="#fff4e6"/></svg><svg viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="#fff4e6" opacity=".45"/><rect x="2" y="2" width="17" height="9" rx="2" fill="#fff4e6"/><rect x="24.5" y="4.5" width="2" height="4" rx="1" fill="#fff4e6" opacity=".45"/></svg></span></div><div class="ilot"></div>
+<style>
+.h3{position:absolute;top:0;left:0;right:0;height:250px;background:radial-gradient(220px 160px at 50% 62%,rgba(247,150,40,.45),transparent 70%),linear-gradient(180deg,#2c1610,#0d0807)}
+.h3 img{position:absolute;left:50%;top:64px;width:250px;margin-left:-125px;transform:rotate(-8deg);filter:drop-shadow(0 26px 22px rgba(0,0,0,.75))}
+.h3 .rond{position:absolute;top:58px}
+.c3{position:absolute;top:236px;left:0;right:0;bottom:0;border-radius:30px 30px 0 0;background:var(--bg);padding:18px 20px 0;box-shadow:0 -14px 30px rgba(0,0,0,.4)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.seg div{border-radius:16px;padding:8px 0;text-align:center;background:var(--card);border:1px solid var(--ln)}
+.seg div b{font-family:Anton;font-weight:400;font-size:20px;display:block}
+.seg div span{font-size:11px;color:var(--mu);font-weight:600}
+.seg div.on{background:linear-gradient(180deg,#ff4b3e,#d8191f);border-color:transparent;box-shadow:0 10px 22px rgba(227,38,43,.45)}
+.seg div.on span{color:#fff}
+.st{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 8px}
+.st b{font-size:14.5px;font-weight:800}
+.st span{font-size:11px;font-weight:700;color:var(--j);letter-spacing:.04em}
+.bas3{position:absolute;left:0;right:0;bottom:0;height:108px;padding:14px 20px 0;display:flex;gap:12px;background:linear-gradient(180deg,rgba(13,8,7,.4),#0d0807 35%);z-index:20}
+.qte{display:flex;align-items:center;gap:14px;height:56px;padding:0 14px;border-radius:18px;background:var(--card);border:1px solid var(--ln);font-weight:800;font-size:16px}
+.qte span{color:var(--mu);font-size:20px}
+</style>
+<div class="h3"><img src="../img/tacos.png" alt=""><div class="rond" style="left:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></div><div class="rond" style="right:20px"><svg viewBox="0 0 24 24" fill="#e3262b"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg></div></div>
+<div class="c3">
+<div style="display:flex;justify-content:space-between;align-items:flex-end"><div><div style="font-family:Anton;font-size:30px;line-height:1">COMPOSE TON TACOS</div>
+<div class="mu" style="font-size:12px;margin-top:4px">Généreux, croustillant… et gratiné si tu veux.</div></div></div>
+<div class="seg"><div><b>M</b><span>8,50 € · 1 viande</span></div><div class="on"><b>L</b><span>11,50 € · 2 viandes</span></div><div><b>XL</b><span>13,50 € · 3 viandes</span></div></div>
+<div class="st"><b>Choisis ta viande</b><span>2 / 2 SÉLECTIONNÉES</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:7px">
+<div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/escalope.png) center/contain no-repeat;margin-bottom:3px"></div>Escalope de poulet</div><div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/viande-hachee.png) center/contain no-repeat;margin-bottom:3px"></div>Viande hachée</div><div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/cordon-bleu.png) center/contain no-repeat;margin-bottom:3px"></div>Cordon bleu</div>
+<div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/tenders.png) center/contain no-repeat;margin-bottom:3px"></div>Tenders</div><div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/nuggets.png) center/contain no-repeat;margin-bottom:3px"></div>Nuggets</div><div class="carte" style="position:relative;padding:6px 4px 7px;text-align:center;font-size:10.5px;font-weight:700;border-radius:16px;"><div style="height:36px;background:url(../img/chicken-pane.png) center/contain no-repeat;margin-bottom:3px"></div>Chicken pané</div></div>
+<div class="st"><b>Choisis ta sauce</b><span>2 MAX</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Mayonnaise</span><span class="chip">Ketchup</span><span class="chip">Algérienne</span><span class="chip">Harissa</span><span class="chip">Blanche</span>
+<span class="chip">BBQ</span><span class="chip">Tartare</span><span class="chip">Curry</span><span class="chip">Biggy</span><span class="chip">Andalouse</span></div>
+<div class="st"><b>Suppléments</b><span>OPTIONNEL</span></div>
+<div style="display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:16px;background:linear-gradient(90deg,rgba(247,194,26,.22),rgba(247,194,26,.04));border:1px solid var(--ln);background:var(--card)!important">
+<div style="width:52px;height:38px;border-radius:10px;background:url(../img/gratin.jpg) center/cover"></div>
+<span style="flex:1;font-weight:800;font-size:14px">Gratinage<div class="mu" style="font-size:11px;font-weight:600">Fromage fondu, doré au four</div></span>
+<span style="font-weight:800;color:var(--j)">+3,50 €</span><span style="width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(255,244,230,.3)"></span></div>
+<div style="display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--ln)">
+<span style="width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(255,244,230,.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;"></span>
+<span style="flex:1;font-weight:600;font-size:13.5px">Boursin</span><span style="font-weight:800;color:var(--mu);font-size:13.5px">+2,00 €</span></div><div style="display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--ln)">
+<span style="width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(255,244,230,.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;"></span>
+<span style="flex:1;font-weight:600;font-size:13.5px">Raclette</span><span style="font-weight:800;color:var(--mu);font-size:13.5px">+2,00 €</span></div><div style="display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid var(--ln)">
+<span style="width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(255,244,230,.3);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;"></span>
+<span style="flex:1;font-weight:600;font-size:13.5px">Bacon</span><span style="font-weight:800;color:var(--mu);font-size:13.5px">+2,50 €</span></div>
+</div>
+<div class="bas3"><div class="qte"><span>–</span>1<span>+</span></div><div class="btn" style="flex:1">Ajouter · 11,50 €</div></div>
+</div></body></html>

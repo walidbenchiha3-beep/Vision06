@@ -1,0 +1,74 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/img/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-600-normal.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/img/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-5"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-5"] .abs { position: absolute; }
+    [data-composition-id="scene-5"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-5"] .fond { position: absolute; inset: 0; background: radial-gradient(900px 900px at 50% 52%, #2a100c 0%, #120706 45%, #050303 80%); }
+    [data-composition-id="scene-5"] .faisceau { position: absolute; left: 50%; top: -300px; width: 1500px; height: 2300px; margin-left: -750px; transform-origin: 50% 0;
+        background: conic-gradient(from 168deg at 50% 0%, transparent 0deg, rgba(255,190,110,.16) 8deg, transparent 16deg, rgba(227,38,43,.12) 22deg, transparent 30deg); mix-blend-mode: screen; }
+    [data-composition-id="scene-5"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; background: url("assets/img/bokeh-1.png") center/cover; opacity: .28; }
+    [data-composition-id="scene-5"] .bloc { position: absolute; left: 120px; width: 768px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-5"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; line-height: 1.02; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+    [data-composition-id="scene-5"] .an em { font-style: normal; color: #f7c21a; }
+    [data-composition-id="scene-5"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: .34em; text-transform: uppercase; white-space: nowrap; }
+    [data-composition-id="scene-5"] .ch { display: inline-block; }
+    [data-composition-id="scene-5"] .filet { height: 4px; width: 140px; border-radius: 2px; background: linear-gradient(90deg, #e3262b, #f7c21a); margin: 26px 0 0; }
+    [data-composition-id="scene-5"] .persp { position: absolute; left: 50%; top: 50%; width: 418px; height: 872px; margin: -436px 0 0 -209px; }
+    [data-composition-id="scene-5"] .tel { position: absolute; inset: 0; border-radius: 66px; padding: 12px;
+        background: linear-gradient(135deg, #8a807a 0%, #3a332f 14%, #161312 46%, #2c2623 70%, #8f857e 100%);
+        box-shadow: inset 0 0 0 1.5px #000, inset 0 0 0 3px #5a514b, inset 0 0 0 4px #1a1614, 0 60px 120px rgba(0,0,0,.75), 0 18px 36px rgba(0,0,0,.55); }
+    [data-composition-id="scene-5"] .tel .bt1 { position: absolute; right: -4px; top: 210px; width: 5px; height: 100px; border-radius: 3px; background: linear-gradient(90deg, #2a2421, #8a807a); }
+    [data-composition-id="scene-5"] .tel .bt2 { position: absolute; left: -4px; top: 180px; width: 5px; height: 62px; border-radius: 3px; background: linear-gradient(90deg, #8a807a, #2a2421); box-shadow: 0 86px 0 #4a423d; }
+    [data-composition-id="scene-5"] .ecr { position: relative; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; background: #0d0807; }
+    [data-composition-id="scene-5"] .ecr img { position: absolute; left: 0; top: 0; width: 394px; height: 848px; }
+    [data-composition-id="scene-5"] .ilot { position: absolute; left: 50%; top: 23px; width: 122px; height: 36px; margin-left: -61px; background: #000; border-radius: 20px; z-index: 9; }
+    [data-composition-id="scene-5"] .ref { position: absolute; left: 12px; top: 12px; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; z-index: 8; pointer-events: none; }
+    [data-composition-id="scene-5"] .ref i { position: absolute; left: -300px; top: -200px; width: 260px; height: 1300px; transform: rotate(24deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
+    [data-composition-id="scene-5"] .ref b { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.10), rgba(255,255,255,0) 34%); }
+    [data-composition-id="scene-5"] .tap { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55), rgba(255,255,255,.15) 60%, transparent 70%); border: 2px solid rgba(255,255,255,.7); z-index: 7; opacity: 0; }
+    [data-composition-id="scene-5"] .sol { position: absolute; width: 760px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.85), transparent); }
+    [data-composition-id="scene-5"] .flot { position: absolute; filter: drop-shadow(0 40px 50px rgba(0,0,0,.7)) drop-shadow(0 10px 14px rgba(0,0,0,.5)); }
+    [data-composition-id="scene-5"] .verre { position: absolute; background: rgba(34,24,21,.74); border: 1px solid rgba(255,244,230,.16); border-radius: 30px; box-shadow: 0 40px 80px rgba(0,0,0,.6); color: #fff4e6; font-family: "Inter", sans-serif; }
+    [data-composition-id="scene-5"] .lueur { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; background: radial-gradient(closest-side, rgba(255,214,140,.55), rgba(227,38,43,.2) 45%, transparent 75%); mix-blend-mode: screen; opacity: 0; }
+    [data-composition-id="scene-5"] .part { position: absolute; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="scene-5" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-5-cadre" data-start="0" data-duration="5.5">
+      <div class="fond" style="background:radial-gradient(900px 900px at 50% 55%,#2a100c,#100605 55%,#040303)"></div><div class="bokeh" id="s5-bk"></div><div class="faisceau" id="s5-fx"></div>
+      <div class="sol" style="left:160px;top:1720px"></div>
+      <div class="persp" id="s5-p"><div class="tel" id="s5-p-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s5-p-e"><img id="s5-i0" src="assets/ecrans/panier.jpg" alt="" style=""><img id="s5-i1" src="assets/ecrans/validation.jpg" alt="" style="transform:translateX(394px)"><img id="s5-i2" src="assets/ecrans/wa-0.jpg" alt="" style="transform:translateY(848px)"><img id="s5-i3" src="assets/ecrans/wa-1.jpg" alt="" style="opacity:0"><div class="tap" id="s5-tp0" style="left:197px;top:790px"></div><div class="tap" id="s5-tp1" style="left:197px;top:601px;z-index:7"></div><div class="tap" id="s5-tp2" style="left:357px;top:790px;z-index:7"></div></div><div class="ilot"></div><div class="ref"><b></b><i id="s5-p-r" data-layout-allow-overflow></i></div></div></div>
+      <div class="verre" id="s5-tot" style="left:130px;top:900px;padding:22px 28px;opacity:0"><div class="ui" style="font-size:28px;color:#f7c21a">Total</div><div style="font-family:Anton;font-size:76px;line-height:1.05">44,50 €</div><div style="font-size:28px;font-weight:600;color:rgba(255,244,230,.7)">3 articles</div></div>
+      <div class="abs" id="s5-wa" style="left:790px;top:760px;width:190px;height:190px;border-radius:54px;background:linear-gradient(180deg,#2fe57a,#1aa858);display:flex;align-items:center;justify-content:center;box-shadow:0 40px 70px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.4);opacity:0">
+        <svg viewBox="0 0 32 32" width="112" height="112"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm5.8 15.4c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.9-1.7-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></div>
+      <div class="bloc" id="s5-t" style="top:304px"><div class="an" style="font-size:100px"><span class="ch">C</span><span class="ch">O</span><span class="ch">M</span><span class="ch">M</span><span class="ch">A</span><span class="ch">N</span><span class="ch">D</span><span class="ch">E</span><span class="ch">Z</span> <span class="ch">E</span><span class="ch">N</span></div><div class="an" style="font-size:100px"><em><span class="ch">Q</span><span class="ch">U</span><span class="ch">E</span><span class="ch">L</span><span class="ch">Q</span><span class="ch">U</span><span class="ch">E</span><span class="ch">S</span> <span class="ch">C</span><span class="ch">L</span><span class="ch">I</span><span class="ch">C</span><span class="ch">S</span><span class="ch">.</span></em></div><div class="filet" id="s5-t-f"></div></div>
+      <div class="lueur" id="scene-5-lu"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#scene-5-cadre", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo("#scene-5-lu", { opacity: 0.9 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0.05);
+    tl.fromTo("#s5-fx", { rotation: 6 }, { rotation: -6, duration: 5.5, ease: "none" }, 0);
+    tl.fromTo("#s5-p", { y: 330, scale: 1.3 }, { y: 240, scale: 1.4, duration: 5.5, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s5-p-t", { rotationY: 20, rotationX: 6, transformPerspective: 2400 }, { rotationY: -12, rotationX: 3, duration: 5.5, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s5-tot", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.6);
+    tl.to("#s5-tot", { opacity: 0, x: -60, duration: 0.35, ease: "power2.in" }, 1.6);
+    tl.fromTo("#s5-tp0", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 2.2, duration: 0.5, ease: "power2.out" }, 1.2);
+    tl.fromTo("#s5-i1", { opacity: 1, x: 394 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.inOut" }, 1.35);
+    tl.fromTo("#s5-tp1", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 2.2, duration: 0.5, ease: "power2.out" }, 2.5);
+    tl.fromTo("#s5-i2", { opacity: 1, y: 848 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.inOut" }, 2.65);
+    tl.fromTo("#s5-wa", { opacity: 0, scale: 0.4, rotation: -30 }, { opacity: 1, scale: 1, rotation: -10, duration: 0.7, ease: "back.out(1.6)" }, 2.7);
+    tl.to("#s5-wa", { y: -50, rotation: -4, duration: 2.1, ease: "sine.inOut" }, 3.4);
+    tl.fromTo("#s5-tp2", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 2, duration: 0.5, ease: "power2.out" }, 3.45);
+    tl.fromTo("#s5-i3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 3.55);
+    tl.fromTo("#s5-p-r", { x: 0 }, { x: 900, duration: 1.6, ease: "power2.inOut" }, 3.7);
+    tl.fromTo("#s5-t .ch", { opacity: 0, y: 46, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "expo.out", stagger: 0.028 }, 0.45);
+    tl.fromTo("#s5-t-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.out" }, 0.8500000000000001);
+    tl.to("#s5-t", { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.05);
+    window.__timelines["scene-5"] = tl;
+  </script>
+</template>

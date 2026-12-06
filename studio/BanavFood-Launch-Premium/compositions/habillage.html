@@ -1,0 +1,16 @@
+<template>
+  <style>
+    [data-composition-id="habillage"] { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    [data-composition-id="habillage"] .g { position: absolute; left: -64px; top: -64px; width: 1208px; height: 2048px; background: url("assets/img/grain.png"); opacity: .5; mix-blend-mode: overlay; }
+    [data-composition-id="habillage"] .v { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.5) 100%); }
+  </style>
+  <div id="root" data-composition-id="habillage" data-width="1080" data-height="1920">
+    <div class="g clip" id="hb-g" data-start="0" data-duration="30.0"></div>
+    <div class="v clip" id="hb-v" data-start="0" data-duration="30.0"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hb-g", { x: 0, y: 0 }, { x: 48, y: 36, duration: 30.0, ease: "steps(240)" }, 0);
+    window.__timelines["habillage"] = tl;
+  </script>
+</template>

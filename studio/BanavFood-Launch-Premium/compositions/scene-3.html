@@ -1,0 +1,77 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/img/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-600-normal.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/img/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-3"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-3"] .abs { position: absolute; }
+    [data-composition-id="scene-3"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-3"] .fond { position: absolute; inset: 0; background: radial-gradient(900px 900px at 50% 52%, #2a100c 0%, #120706 45%, #050303 80%); }
+    [data-composition-id="scene-3"] .faisceau { position: absolute; left: 50%; top: -300px; width: 1500px; height: 2300px; margin-left: -750px; transform-origin: 50% 0;
+        background: conic-gradient(from 168deg at 50% 0%, transparent 0deg, rgba(255,190,110,.16) 8deg, transparent 16deg, rgba(227,38,43,.12) 22deg, transparent 30deg); mix-blend-mode: screen; }
+    [data-composition-id="scene-3"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; background: url("assets/img/bokeh-1.png") center/cover; opacity: .28; }
+    [data-composition-id="scene-3"] .bloc { position: absolute; left: 120px; width: 768px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-3"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; line-height: 1.02; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+    [data-composition-id="scene-3"] .an em { font-style: normal; color: #f7c21a; }
+    [data-composition-id="scene-3"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: .34em; text-transform: uppercase; white-space: nowrap; }
+    [data-composition-id="scene-3"] .ch { display: inline-block; }
+    [data-composition-id="scene-3"] .filet { height: 4px; width: 140px; border-radius: 2px; background: linear-gradient(90deg, #e3262b, #f7c21a); margin: 26px 0 0; }
+    [data-composition-id="scene-3"] .persp { position: absolute; left: 50%; top: 50%; width: 418px; height: 872px; margin: -436px 0 0 -209px; }
+    [data-composition-id="scene-3"] .tel { position: absolute; inset: 0; border-radius: 66px; padding: 12px;
+        background: linear-gradient(135deg, #8a807a 0%, #3a332f 14%, #161312 46%, #2c2623 70%, #8f857e 100%);
+        box-shadow: inset 0 0 0 1.5px #000, inset 0 0 0 3px #5a514b, inset 0 0 0 4px #1a1614, 0 60px 120px rgba(0,0,0,.75), 0 18px 36px rgba(0,0,0,.55); }
+    [data-composition-id="scene-3"] .tel .bt1 { position: absolute; right: -4px; top: 210px; width: 5px; height: 100px; border-radius: 3px; background: linear-gradient(90deg, #2a2421, #8a807a); }
+    [data-composition-id="scene-3"] .tel .bt2 { position: absolute; left: -4px; top: 180px; width: 5px; height: 62px; border-radius: 3px; background: linear-gradient(90deg, #8a807a, #2a2421); box-shadow: 0 86px 0 #4a423d; }
+    [data-composition-id="scene-3"] .ecr { position: relative; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; background: #0d0807; }
+    [data-composition-id="scene-3"] .ecr img { position: absolute; left: 0; top: 0; width: 394px; height: 848px; }
+    [data-composition-id="scene-3"] .ilot { position: absolute; left: 50%; top: 23px; width: 122px; height: 36px; margin-left: -61px; background: #000; border-radius: 20px; z-index: 9; }
+    [data-composition-id="scene-3"] .ref { position: absolute; left: 12px; top: 12px; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; z-index: 8; pointer-events: none; }
+    [data-composition-id="scene-3"] .ref i { position: absolute; left: -300px; top: -200px; width: 260px; height: 1300px; transform: rotate(24deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
+    [data-composition-id="scene-3"] .ref b { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.10), rgba(255,255,255,0) 34%); }
+    [data-composition-id="scene-3"] .tap { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55), rgba(255,255,255,.15) 60%, transparent 70%); border: 2px solid rgba(255,255,255,.7); z-index: 7; opacity: 0; }
+    [data-composition-id="scene-3"] .sol { position: absolute; width: 760px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.85), transparent); }
+    [data-composition-id="scene-3"] .flot { position: absolute; filter: drop-shadow(0 40px 50px rgba(0,0,0,.7)) drop-shadow(0 10px 14px rgba(0,0,0,.5)); }
+    [data-composition-id="scene-3"] .verre { position: absolute; background: rgba(34,24,21,.74); border: 1px solid rgba(255,244,230,.16); border-radius: 30px; box-shadow: 0 40px 80px rgba(0,0,0,.6); color: #fff4e6; font-family: "Inter", sans-serif; }
+    [data-composition-id="scene-3"] .lueur { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; background: radial-gradient(closest-side, rgba(255,214,140,.55), rgba(227,38,43,.2) 45%, transparent 75%); mix-blend-mode: screen; opacity: 0; }
+    [data-composition-id="scene-3"] .part { position: absolute; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="scene-3" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-3-cadre" data-start="0" data-duration="5.4">
+      <div class="fond" style="background:radial-gradient(900px 900px at 50% 55%,#2b120d,#100605 55%,#050303)"></div><div class="bokeh" id="s3-bk"></div><div class="faisceau" id="s3-fx"></div>
+      <div class="sol" style="left:160px;top:1720px"></div>
+      <div class="persp" id="s3-p"><div class="tel" id="s3-p-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s3-p-e"><img id="s3-i0" src="assets/ecrans/carte-long.jpg" alt="" style="height:1500px"><img id="s3-ch" src="assets/ecrans/carte-chrome.png" alt="" style="z-index:3"></div><div class="ilot"></div><div class="ref"><b></b><i id="s3-p-r" data-layout-allow-overflow></i></div></div></div>
+      <img class="flot" id="s3-a" src="assets/img/chicken-beef.jpg" alt="" style="left:40px;top:560px;width:340px;border-radius:40px;opacity:0"><img class="flot" id="s3-b" src="assets/img/smash-americain.png" alt="" style="left:610px;top:1380px;width:450px;opacity:0"><img class="flot" id="s3-c" src="assets/img/tacos.png" alt="" style="left:690px;top:560px;width:360px;opacity:0"><div class="abs" id="s3-d" style="left:-40px;top:1380px;width:380px;height:380px;border-radius:50%;background:url(assets/img/pizza-macro.jpg) center/cover;box-shadow:0 40px 70px rgba(0,0,0,.75);opacity:0"></div>
+      <div class="bloc" id="s3-m0" style="top:290px;opacity:0"><div class="ui" style="font-size:28px;color:#f7c21a">La carte</div><div class="an" style="font-size:112px;margin-top:10px">BURGERS</div></div><div class="bloc" id="s3-m1" style="top:290px;opacity:0"><div class="ui" style="font-size:28px;color:#f7c21a">La carte</div><div class="an" style="font-size:112px;margin-top:10px">SMASH BURGERS</div></div><div class="bloc" id="s3-m2" style="top:290px;opacity:0"><div class="ui" style="font-size:28px;color:#f7c21a">La carte</div><div class="an" style="font-size:112px;margin-top:10px">TACOS</div></div><div class="bloc" id="s3-m3" style="top:290px;opacity:0"><div class="ui" style="font-size:28px;color:#f7c21a">La carte</div><div class="an" style="font-size:112px;margin-top:10px">PIZZAS</div></div>
+      <div class="lueur" id="scene-3-lu"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#scene-3-cadre", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo("#scene-3-lu", { opacity: 0.9 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0.05);
+    tl.fromTo("#s3-fx", { rotation: 8 }, { rotation: -6, duration: 5.4, ease: "none" }, 0);
+    tl.fromTo("#s3-bk", { y: -60 }, { y: 80, duration: 5.4, ease: "none" }, 0);
+    tl.fromTo("#s3-p", { y: 300, scale: 1.25 }, { y: 220, scale: 1.34, duration: 5.4, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s3-p-t", { rotationY: 26, rotationX: 6, transformPerspective: 2400 }, { rotationY: 10, rotationX: 2, duration: 5.4, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s3-i0", { y: 0 }, { y: -652, duration: 3.6, ease: "power2.inOut" }, 0.9);
+    tl.fromTo("#s3-p-r", { x: 0 }, { x: 900, duration: 1.8, ease: "power2.inOut" }, 2.4);
+    tl.fromTo("#s3-a", { opacity: 0, scale: 0.6, rotation: -32, y: 80 }, { opacity: 1, scale: 1, rotation: -12, y: 0, duration: 0.8, ease: "expo.out" }, 0.5);
+    tl.to("#s3-a", { y: -50, rotation: -6, duration: 4.10, ease: "sine.inOut" }, 1.3);
+    tl.fromTo("#s3-b", { opacity: 0, scale: 0.6, rotation: -12, y: 80 }, { opacity: 1, scale: 1, rotation: 8, y: 0, duration: 0.8, ease: "expo.out" }, 1.6);
+    tl.to("#s3-b", { y: -50, rotation: 14, duration: 3.00, ease: "sine.inOut" }, 2.4000000000000004);
+    tl.fromTo("#s3-c", { opacity: 0, scale: 0.6, rotation: -6, y: 80 }, { opacity: 1, scale: 1, rotation: 14, y: 0, duration: 0.8, ease: "expo.out" }, 2.7);
+    tl.to("#s3-c", { y: -50, rotation: 20, duration: 1.90, ease: "sine.inOut" }, 3.5);
+    tl.fromTo("#s3-d", { opacity: 0, scale: 0.6, rotation: -30, y: 80 }, { opacity: 1, scale: 1, rotation: -10, y: 0, duration: 0.8, ease: "expo.out" }, 3.8);
+    tl.to("#s3-d", { y: -50, rotation: -4, duration: 0.80, ease: "sine.inOut" }, 4.6);
+    tl.fromTo("#s3-m0", { opacity: 0, y: 40, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 0.5);
+    tl.to("#s3-m0", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 1.28);
+    tl.fromTo("#s3-m1", { opacity: 0, y: 40, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 1.6);
+    tl.to("#s3-m1", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 2.38);
+    tl.fromTo("#s3-m2", { opacity: 0, y: 40, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 2.7);
+    tl.to("#s3-m2", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, 3.48);
+    tl.fromTo("#s3-m3", { opacity: 0, y: 40, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "expo.out" }, 3.8);
+    tl.to("#s3-m3", { opacity: 0, duration: 0.3, ease: "power2.in" }, 4.95);
+    window.__timelines["scene-3"] = tl;
+  </script>
+</template>

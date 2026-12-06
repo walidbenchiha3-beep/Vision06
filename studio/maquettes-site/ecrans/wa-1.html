@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../img/Anton-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(../img/Inter-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../img/Inter-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(../img/Inter-800-normal.woff2)}
+@font-face{font-family:Playfair;font-style:italic;font-weight:700;src:url(../img/PlayfairDisplay-700-italic.woff2)}
+@font-face{font-family:Playfair;font-style:italic;font-weight:800;src:url(../img/PlayfairDisplay-800-italic.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--r:#e3262b;--r2:#ff4a3d;--j:#f7c21a;--c:#fff4e6;--bg:#0d0807;--card:#1a1311;--ln:rgba(255,244,230,.09);--mu:rgba(255,244,230,.55)}
+html,body{width:1200px;height:1500px;background:#070404;overflow:hidden;font-family:Inter,sans-serif;color:var(--c)}
+.stage{position:absolute;inset:0;overflow:hidden;
+ background:radial-gradient(700px 600px at 62% 48%,rgba(227,38,43,.30),transparent 70%),
+  radial-gradient(500px 420px at 22% 86%,rgba(247,194,26,.13),transparent 70%),
+  radial-gradient(900px 700px at 50% 0%,#1d0f0c,#070404 70%)}
+.stage:before{content:"";position:absolute;inset:-100px;background:url(../img/bokeh-1.png) center/1500px auto;opacity:.33;filter:blur(2px)}
+.stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.entete{position:absolute;left:70px;right:70px;top:54px;display:flex;align-items:center;justify-content:space-between;z-index:5}
+.marque{display:flex;align-items:center;gap:18px}
+.marque img{height:78px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.marque b{font-family:Anton;font-size:30px;letter-spacing:.04em;display:block;font-weight:400}
+.marque span{white-space:nowrap;font-size:15px;color:var(--mu);letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.etape{text-align:right}
+.etape i{font-family:Playfair;font-size:44px;color:var(--j);display:block;line-height:1}
+.etape span{font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:var(--mu);font-weight:600}
+.pied{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,244,230,.42);font-weight:600;z-index:5}
+/* téléphone */
+.scene{position:absolute;left:50%;top:150px;width:418px;height:872px;margin-left:-209px;zoom:1.36;perspective:2200px;z-index:3}
+.tel{position:absolute;inset:0;border-radius:66px;transform:rotateY(-11deg) rotateX(3deg) rotateZ(1.2deg);transform-style:preserve-3d;
+ background:linear-gradient(135deg,#6b625c,#2b2522 18%,#141110 50%,#3a332f 82%,#7a706a);padding:12px;
+ box-shadow:0 0 0 1.5px #000 inset,0 0 0 3px #4a423d inset,40px 60px 90px rgba(0,0,0,.75),12px 18px 30px rgba(0,0,0,.6),-1px -1px 0 rgba(255,255,255,.18)}
+.tel:before{content:"";position:absolute;right:-4px;top:200px;width:5px;height:96px;border-radius:3px;background:linear-gradient(90deg,#2a2421,#6f6660)}
+.tel:after{content:"";position:absolute;left:-4px;top:170px;width:5px;height:60px;border-radius:3px;background:linear-gradient(90deg,#6f6660,#2a2421);box-shadow:0 90px 0 #3d3531}
+.ecran{position:relative;width:394px;height:848px;border-radius:55px;overflow:hidden;background:var(--bg);font-size:14px}
+.reflet{position:absolute;inset:0;border-radius:55px;pointer-events:none;z-index:50;
+ background:linear-gradient(118deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 28%,transparent 42%)}
+.ilot{position:absolute;left:50%;top:11px;width:122px;height:36px;margin-left:-61px;background:#000;border-radius:20px;z-index:40}
+.statut{position:absolute;left:0;right:0;top:0;height:54px;display:flex;align-items:center;justify-content:space-between;padding:4px 30px 0 40px;font-weight:600;font-size:16px;z-index:30}
+.statut svg{height:13px;margin-left:6px}
+.indic{position:absolute;left:50%;bottom:8px;width:136px;height:5px;margin-left:-68px;border-radius:3px;background:rgba(255,244,230,.85);z-index:40}
+.sol{position:absolute;left:50%;top:1330px;width:760px;height:90px;margin-left:-380px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),transparent);filter:blur(6px);z-index:2}
+/* éléments d'interface */
+.pad{padding:0 20px}
+.an{font-family:Anton;font-weight:400;letter-spacing:.01em}
+.pf{font-family:Playfair;font-style:italic}
+.mu{color:var(--mu)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:18px;font-weight:800;font-size:16px;letter-spacing:.01em;
+ background:linear-gradient(180deg,#ff4b3e,#d8191f);box-shadow:0 12px 28px rgba(227,38,43,.45),0 1px 0 rgba(255,255,255,.35) inset;color:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:16px;background:rgba(255,244,230,.07);border:1px solid var(--ln);font-size:12.5px;font-weight:600;white-space:nowrap}
+.chip.on{background:rgba(227,38,43,.16);border-color:rgba(255,74,61,.75);color:#fff}
+.chip.on:before{content:"✓";font-weight:800;color:var(--r2)}
+.carte{background:linear-gradient(180deg,#1e1613,#160f0d);border:1px solid var(--ln);border-radius:22px}
+.titre-sec{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 10px}
+.titre-sec b{font-size:17px;font-weight:800}
+.titre-sec span{font-size:12px;color:var(--j);font-weight:600}
+.nav{position:absolute;left:14px;right:14px;bottom:22px;height:66px;border-radius:26px;display:flex;justify-content:space-around;align-items:center;z-index:35;
+ background:rgba(30,22,19,.78);backdrop-filter:blur(18px);border:1px solid rgba(255,244,230,.1);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;color:var(--mu);position:relative}
+.nav div.on{color:var(--j)}
+.nav svg{width:23px;height:23px}
+.badge{position:absolute;top:-5px;right:2px;min-width:17px;height:17px;border-radius:9px;background:var(--r);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.rond{width:42px;height:42px;border-radius:21px;background:rgba(255,244,230,.08);border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;position:relative}
+.rond svg{width:20px;height:20px}
+.prix{font-family:Anton;font-size:19px;color:var(--j);letter-spacing:.02em}
+.plus{width:34px;height:34px;border-radius:12px;background:var(--r);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;box-shadow:0 6px 14px rgba(227,38,43,.45)}
+/* objets flottants hors écran */
+.flot{position:absolute;z-index:4}
+.ombre-flot{filter:drop-shadow(0 30px 40px rgba(0,0,0,.7)) drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.verre{background:rgba(32,23,20,.72);backdrop-filter:blur(16px);border:1px solid rgba(255,244,230,.14);border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+
+html,body{width:394px;height:848px;background:transparent} .ecran{border-radius:0;height:848px;background:#0b141a}</style></head>
+<body><div class="ecran"><div class="statut"><span>21:30</span><span style="display:flex;align-items:center"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff4e6"/><rect x="5" y="5.5" width="3" height="6.5" rx="1" fill="#fff4e6"/><rect x="10" y="3" width="3" height="9" rx="1" fill="#fff4e6"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff4e6"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5l2.4-3a3.4 3.4 0 0 0-4.8 0zM3.2 6a6.8 6.8 0 0 1 9.6 0l1.5-1.7a9.2 9.2 0 0 0-12.6 0zM.3 2.8a11 11 0 0 1 15.4 0L16 2.5V2.4A13 13 0 0 0 0 2.4z" fill="#fff4e6"/></svg><svg viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.5" fill="none" stroke="#fff4e6" opacity=".45"/><rect x="2" y="2" width="17" height="9" rx="2" fill="#fff4e6"/><rect x="24.5" y="4.5" width="2" height="4" rx="1" fill="#fff4e6" opacity=".45"/></svg></span></div><div class="ilot"></div><div style="position:absolute;inset:0;background:#0b141a url(../img/bokeh-0.png) center/700px;opacity:.18"></div><div style="position:absolute;top:126px;left:0;right:0;text-align:center"><span style="background:#182229;color:#8fa3ad;font-size:12px;padding:5px 12px;border-radius:8px">Aujourd’hui</span></div><div style="position:absolute;top:0;left:0;right:0;height:112px;background:#1f2c33;display:flex;align-items:flex-end;padding:0 16px 12px;gap:12px">
+<span style="color:#e9edef"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></span>
+<img src="../img/logo-banav-food-carre.png" style="width:44px;height:44px;border-radius:22px;background:#0d0807;object-fit:contain">
+<div><b style="font-size:16px;color:#e9edef">Banav' Food · Cannes</b><div style="font-size:12px;color:#8fa3ad">en ligne</div></div></div><div style="position:absolute;right:12px;top:170px;width:300px;background:#005c4b;border-radius:16px 4px 16px 16px;padding:12px 14px 8px;font-size:14px;line-height:1.55;color:#e9edef;box-shadow:0 2px 3px rgba(0,0,0,.3)">
+<b>🍔 Nouvelle commande · À emporter</b><br>1× Tacos L — escalope de poulet, cordon bleu, algérienne, biggy, gratinage, boursin — 17,00 €<br>2× Smash Classic — 17,00 €<br>1× Chicken Beef menu — 10,50 €<br>
+<b>Total : 44,50 €</b><br>Camille Martin · 06 12 34 56 78<br><i style="color:#b9d6cf">Note : sauce à part, s’il vous plaît</i>
+<div style="text-align:right;font-size:11px;color:#8fd3c2;margin-top:2px">21:31 ✓✓</div></div><div style="position:absolute;left:8px;right:8px;bottom:34px;display:flex;gap:8px;align-items:center">
+<div style="flex:1;height:48px;border-radius:24px;background:#1f2c33;color:#8fa3ad;display:flex;align-items:center;padding:0 18px;font-size:14.5px">Message</div>
+<div style="width:48px;height:48px;border-radius:24px;background:#00a884;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 24 24" width="22" height="22" fill="#fff"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></div></div></div></body></html>

@@ -1,0 +1,278 @@
+[
+{
+"type": "montee",
+"t": 0.15,
+"gain": -12,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 0.8,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 1.0,
+"gain": -8,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 1.05,
+"gain": -18,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 1.75,
+"gain": -22,
+"pan": 0.3
+},
+{
+"type": "souffle",
+"t": 3.9,
+"gain": -12,
+"pan": 0.0
+},
+{
+"type": "souffle_doux",
+"t": 4.1,
+"gain": -16,
+"pan": -0.3
+},
+{
+"type": "souffle_court",
+"t": 5.45,
+"gain": -15,
+"pan": 0.4
+},
+{
+"type": "scintille",
+"t": 5.65,
+"gain": -20,
+"pan": 0.3
+},
+{
+"type": "tic",
+"t": 6.2,
+"gain": -18,
+"pan": -0.4
+},
+{
+"type": "souffle",
+"t": 8.9,
+"gain": -12,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 9.4,
+"gain": -17,
+"pan": -0.4
+},
+{
+"type": "tic",
+"t": 9.4,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "souffle_doux",
+"t": 9.9,
+"gain": -20,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 10.5,
+"gain": -17,
+"pan": 0.4
+},
+{
+"type": "tic",
+"t": 10.5,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 11.6,
+"gain": -17,
+"pan": 0.4
+},
+{
+"type": "tic",
+"t": 11.6,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 12.7,
+"gain": -17,
+"pan": -0.4
+},
+{
+"type": "tic",
+"t": 12.7,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 13.9,
+"gain": -12,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 14.9,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 15.35,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 15.9,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 16.35,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 16.85,
+"gain": -20,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 17.3,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 17.75,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "ping",
+"t": 18.35,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 18.9,
+"gain": -12,
+"pan": 0.0
+},
+{
+"type": "tic",
+"t": 19.5,
+"gain": -18,
+"pan": -0.4
+},
+{
+"type": "clic",
+"t": 20.1,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 20.25,
+"gain": -16,
+"pan": 0.3
+},
+{
+"type": "clic",
+"t": 21.4,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 21.55,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 22.35,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "ping",
+"t": 22.45,
+"gain": -14,
+"pan": 0.2
+},
+{
+"type": "montee",
+"t": 23.0,
+"gain": -14,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 24.0,
+"gain": -10,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 24.1,
+"gain": -13,
+"pan": 0.0
+},
+{
+"type": "souffle_doux",
+"t": 24.5,
+"gain": -18,
+"pan": 0.4
+},
+{
+"type": "montee",
+"t": 26.0,
+"gain": -14,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 26.85,
+"gain": -13,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 27.05,
+"gain": -8,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 27.1,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "tic",
+"t": 27.85,
+"gain": -14,
+"pan": 0.0
+}
+]

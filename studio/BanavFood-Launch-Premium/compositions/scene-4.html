@@ -1,0 +1,85 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/img/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-600-normal.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/img/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-4"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-4"] .abs { position: absolute; }
+    [data-composition-id="scene-4"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-4"] .fond { position: absolute; inset: 0; background: radial-gradient(900px 900px at 50% 52%, #2a100c 0%, #120706 45%, #050303 80%); }
+    [data-composition-id="scene-4"] .faisceau { position: absolute; left: 50%; top: -300px; width: 1500px; height: 2300px; margin-left: -750px; transform-origin: 50% 0;
+        background: conic-gradient(from 168deg at 50% 0%, transparent 0deg, rgba(255,190,110,.16) 8deg, transparent 16deg, rgba(227,38,43,.12) 22deg, transparent 30deg); mix-blend-mode: screen; }
+    [data-composition-id="scene-4"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; background: url("assets/img/bokeh-1.png") center/cover; opacity: .28; }
+    [data-composition-id="scene-4"] .bloc { position: absolute; left: 120px; width: 768px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-4"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; line-height: 1.02; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+    [data-composition-id="scene-4"] .an em { font-style: normal; color: #f7c21a; }
+    [data-composition-id="scene-4"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: .34em; text-transform: uppercase; white-space: nowrap; }
+    [data-composition-id="scene-4"] .ch { display: inline-block; }
+    [data-composition-id="scene-4"] .filet { height: 4px; width: 140px; border-radius: 2px; background: linear-gradient(90deg, #e3262b, #f7c21a); margin: 26px 0 0; }
+    [data-composition-id="scene-4"] .persp { position: absolute; left: 50%; top: 50%; width: 418px; height: 872px; margin: -436px 0 0 -209px; }
+    [data-composition-id="scene-4"] .tel { position: absolute; inset: 0; border-radius: 66px; padding: 12px;
+        background: linear-gradient(135deg, #8a807a 0%, #3a332f 14%, #161312 46%, #2c2623 70%, #8f857e 100%);
+        box-shadow: inset 0 0 0 1.5px #000, inset 0 0 0 3px #5a514b, inset 0 0 0 4px #1a1614, 0 60px 120px rgba(0,0,0,.75), 0 18px 36px rgba(0,0,0,.55); }
+    [data-composition-id="scene-4"] .tel .bt1 { position: absolute; right: -4px; top: 210px; width: 5px; height: 100px; border-radius: 3px; background: linear-gradient(90deg, #2a2421, #8a807a); }
+    [data-composition-id="scene-4"] .tel .bt2 { position: absolute; left: -4px; top: 180px; width: 5px; height: 62px; border-radius: 3px; background: linear-gradient(90deg, #8a807a, #2a2421); box-shadow: 0 86px 0 #4a423d; }
+    [data-composition-id="scene-4"] .ecr { position: relative; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; background: #0d0807; }
+    [data-composition-id="scene-4"] .ecr img { position: absolute; left: 0; top: 0; width: 394px; height: 848px; }
+    [data-composition-id="scene-4"] .ilot { position: absolute; left: 50%; top: 23px; width: 122px; height: 36px; margin-left: -61px; background: #000; border-radius: 20px; z-index: 9; }
+    [data-composition-id="scene-4"] .ref { position: absolute; left: 12px; top: 12px; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; z-index: 8; pointer-events: none; }
+    [data-composition-id="scene-4"] .ref i { position: absolute; left: -300px; top: -200px; width: 260px; height: 1300px; transform: rotate(24deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
+    [data-composition-id="scene-4"] .ref b { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.10), rgba(255,255,255,0) 34%); }
+    [data-composition-id="scene-4"] .tap { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55), rgba(255,255,255,.15) 60%, transparent 70%); border: 2px solid rgba(255,255,255,.7); z-index: 7; opacity: 0; }
+    [data-composition-id="scene-4"] .sol { position: absolute; width: 760px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.85), transparent); }
+    [data-composition-id="scene-4"] .flot { position: absolute; filter: drop-shadow(0 40px 50px rgba(0,0,0,.7)) drop-shadow(0 10px 14px rgba(0,0,0,.5)); }
+    [data-composition-id="scene-4"] .verre { position: absolute; background: rgba(34,24,21,.74); border: 1px solid rgba(255,244,230,.16); border-radius: 30px; box-shadow: 0 40px 80px rgba(0,0,0,.6); color: #fff4e6; font-family: "Inter", sans-serif; }
+    [data-composition-id="scene-4"] .lueur { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; background: radial-gradient(closest-side, rgba(255,214,140,.55), rgba(227,38,43,.2) 45%, transparent 75%); mix-blend-mode: screen; opacity: 0; }
+    [data-composition-id="scene-4"] .part { position: absolute; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="scene-4" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-4-cadre" data-start="0" data-duration="5.4">
+      <div class="fond" style="background:radial-gradient(900px 900px at 50% 60%,#2c140c,#120706 55%,#050303)"></div><div class="bokeh" id="s4-bk"></div><div class="faisceau" id="s4-fx"></div>
+      <div class="persp" id="s4-p"><div class="tel" id="s4-p-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s4-p-e"><img id="s4-i0" src="assets/ecrans/perso-0.jpg" alt="" style=""><img id="s4-i1" src="assets/ecrans/perso-1.jpg" alt="" style="opacity:0"><img id="s4-i2" src="assets/ecrans/perso-2.jpg" alt="" style="opacity:0"><img id="s4-i3" src="assets/ecrans/perso-3.jpg" alt="" style="opacity:0"><img id="s4-i4" src="assets/ecrans/perso-4.jpg" alt="" style="opacity:0"><img id="s4-i5" src="assets/ecrans/perso-4d.jpg" alt="" style="opacity:0"><img id="s4-i6" src="assets/ecrans/perso-5.jpg" alt="" style="opacity:0"><img id="s4-i7" src="assets/ecrans/perso-6.jpg" alt="" style="opacity:0"><div class="tap" id="s4-tp0" style="left:77px;top:454px"></div><div class="tap" id="s4-tp1" style="left:317px;top:454px"></div><div class="tap" id="s4-tp2" style="left:267px;top:616px"></div><div class="tap" id="s4-tp3" style="left:128px;top:692px"></div><div class="tap" id="s4-tp5" style="left:179px;top:635px"></div><div class="tap" id="s4-tp6" style="left:182px;top:683px"></div><div class="tap" id="s4-tp9" style="left:247px;top:782px"></div></div><div class="ilot"></div><div class="ref"><b></b><i id="s4-p-r" data-layout-allow-overflow></i></div></div></div>
+      <img class="flot" id="s4-e" src="assets/img/escalope.png" alt="" style="left:-10px;top:880px;width:300px;opacity:0">
+      <img class="flot" id="s4-c" src="assets/img/cordon-bleu.png" alt="" style="left:800px;top:820px;width:300px;opacity:0">
+      <div class="verre" id="s4-g" style="left:400px;top:1090px;padding:14px;display:flex;align-items:center;gap:16px;opacity:0">
+        <img src="assets/img/gratin.jpg" alt="" style="width:130px;height:92px;border-radius:18px;object-fit:cover">
+        <div><div class="ui" style="font-size:28px;letter-spacing:.12em">Gratinage</div><div style="font-family:Anton;font-size:46px;color:#f7c21a">+3,50 €</div></div></div>
+      <div class="bloc" id="s4-t" style="top:304px"><div class="an" style="font-size:94px"><span class="ch">C</span><span class="ch">O</span><span class="ch">M</span><span class="ch">P</span><span class="ch">O</span><span class="ch">S</span><span class="ch">E</span><span class="ch">Z</span></div><div class="an" style="font-size:94px"><em><span class="ch">S</span><span class="ch">E</span><span class="ch">L</span><span class="ch">O</span><span class="ch">N</span> <span class="ch">V</span><span class="ch">O</span><span class="ch">S</span> <span class="ch">E</span><span class="ch">N</span><span class="ch">V</span><span class="ch">I</span><span class="ch">E</span><span class="ch">S</span><span class="ch">.</span></em></div><div class="filet" id="s4-t-f"></div></div>
+      <div class="lueur" id="scene-4-lu"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#scene-4-cadre", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo("#scene-4-lu", { opacity: 0.9 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0.05);
+    tl.fromTo("#s4-fx", { rotation: -4 }, { rotation: 6, duration: 5.4, ease: "none" }, 0);
+    tl.fromTo("#s4-p", { y: 460, scale: 1.55 }, { y: 360, scale: 1.72, duration: 2.9, ease: "power2.out" }, 0);
+    tl.to("#s4-p", { y: 290, scale: 1.78, duration: 2.5, ease: "sine.inOut" }, 2.9);
+    tl.fromTo("#s4-p-t", { rotationY: -18, rotationX: 8, transformPerspective: 2400 }, { rotationY: -5, rotationX: 3, duration: 5.4, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s4-p-r", { x: 0 }, { x: 900, duration: 1.6, ease: "power2.inOut" }, 3.0);
+    tl.fromTo("#s4-t .ch", { opacity: 0, y: 46, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "expo.out", stagger: 0.028 }, 0.45);
+    tl.fromTo("#s4-t-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.out" }, 0.8500000000000001);
+    tl.to("#s4-t", { opacity: 0, duration: 0.3, ease: "power2.in" }, 4.95);
+    tl.fromTo("#s4-i1", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 1.08);
+    tl.fromTo("#s4-tp0", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 1.0);
+    tl.fromTo("#s4-i2", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 1.53);
+    tl.fromTo("#s4-tp1", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 1.45);
+    tl.fromTo("#s4-i3", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 2.08);
+    tl.fromTo("#s4-tp2", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 2.0);
+    tl.fromTo("#s4-i4", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 2.5300000000000002);
+    tl.fromTo("#s4-tp3", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 2.45);
+    tl.fromTo("#s4-i5", { opacity: 0, y: 140 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 3.0300000000000002);
+    tl.fromTo("#s4-i6", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 3.48);
+    tl.fromTo("#s4-tp5", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 3.4);
+    tl.fromTo("#s4-i7", { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "power2.out" }, 3.93);
+    tl.fromTo("#s4-tp6", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 1.7, duration: 0.5, ease: "power2.out" }, 3.85);
+    tl.fromTo("#s4-tp9", { opacity: 0.95, scale: 0.35 }, { opacity: 0, scale: 2.2, duration: 0.55, ease: "power2.out" }, 4.45);
+    tl.fromTo("#s4-e", { opacity: 0, scale: 0.4, x: 260, rotation: -30 }, { opacity: 1, scale: 1, x: 0, rotation: -12, duration: 0.7, ease: "expo.out" }, 1.0);
+    tl.to("#s4-e", { y: -60, rotation: -4, duration: 3.6, ease: "sine.inOut" }, 1.7);
+    tl.fromTo("#s4-c", { opacity: 0, scale: 0.4, x: -260, rotation: 30 }, { opacity: 1, scale: 1, x: 0, rotation: 12, duration: 0.7, ease: "expo.out" }, 1.45);
+    tl.to("#s4-c", { y: -50, rotation: 4, duration: 3.2, ease: "sine.inOut" }, 2.15);
+    tl.fromTo("#s4-g", { opacity: 0, scale: 0.6, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.6)" }, 3.45);
+    window.__timelines["scene-4"] = tl;
+  </script>
+</template>

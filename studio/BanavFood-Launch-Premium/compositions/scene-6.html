@@ -1,0 +1,134 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/img/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Inter"; src: url("assets/img/Inter-600-normal.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/img/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-6"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-6"] .abs { position: absolute; }
+    [data-composition-id="scene-6"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-6"] .fond { position: absolute; inset: 0; background: radial-gradient(900px 900px at 50% 52%, #2a100c 0%, #120706 45%, #050303 80%); }
+    [data-composition-id="scene-6"] .faisceau { position: absolute; left: 50%; top: -300px; width: 1500px; height: 2300px; margin-left: -750px; transform-origin: 50% 0;
+        background: conic-gradient(from 168deg at 50% 0%, transparent 0deg, rgba(255,190,110,.16) 8deg, transparent 16deg, rgba(227,38,43,.12) 22deg, transparent 30deg); mix-blend-mode: screen; }
+    [data-composition-id="scene-6"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; background: url("assets/img/bokeh-1.png") center/cover; opacity: .28; }
+    [data-composition-id="scene-6"] .bloc { position: absolute; left: 120px; width: 768px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-6"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; line-height: 1.02; white-space: nowrap; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+    [data-composition-id="scene-6"] .an em { font-style: normal; color: #f7c21a; }
+    [data-composition-id="scene-6"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: .34em; text-transform: uppercase; white-space: nowrap; }
+    [data-composition-id="scene-6"] .ch { display: inline-block; }
+    [data-composition-id="scene-6"] .filet { height: 4px; width: 140px; border-radius: 2px; background: linear-gradient(90deg, #e3262b, #f7c21a); margin: 26px 0 0; }
+    [data-composition-id="scene-6"] .persp { position: absolute; left: 50%; top: 50%; width: 418px; height: 872px; margin: -436px 0 0 -209px; }
+    [data-composition-id="scene-6"] .tel { position: absolute; inset: 0; border-radius: 66px; padding: 12px;
+        background: linear-gradient(135deg, #8a807a 0%, #3a332f 14%, #161312 46%, #2c2623 70%, #8f857e 100%);
+        box-shadow: inset 0 0 0 1.5px #000, inset 0 0 0 3px #5a514b, inset 0 0 0 4px #1a1614, 0 60px 120px rgba(0,0,0,.75), 0 18px 36px rgba(0,0,0,.55); }
+    [data-composition-id="scene-6"] .tel .bt1 { position: absolute; right: -4px; top: 210px; width: 5px; height: 100px; border-radius: 3px; background: linear-gradient(90deg, #2a2421, #8a807a); }
+    [data-composition-id="scene-6"] .tel .bt2 { position: absolute; left: -4px; top: 180px; width: 5px; height: 62px; border-radius: 3px; background: linear-gradient(90deg, #8a807a, #2a2421); box-shadow: 0 86px 0 #4a423d; }
+    [data-composition-id="scene-6"] .ecr { position: relative; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; background: #0d0807; }
+    [data-composition-id="scene-6"] .ecr img { position: absolute; left: 0; top: 0; width: 394px; height: 848px; }
+    [data-composition-id="scene-6"] .ilot { position: absolute; left: 50%; top: 23px; width: 122px; height: 36px; margin-left: -61px; background: #000; border-radius: 20px; z-index: 9; }
+    [data-composition-id="scene-6"] .ref { position: absolute; left: 12px; top: 12px; width: 394px; height: 848px; border-radius: 55px; overflow: hidden; z-index: 8; pointer-events: none; }
+    [data-composition-id="scene-6"] .ref i { position: absolute; left: -300px; top: -200px; width: 260px; height: 1300px; transform: rotate(24deg); background: linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
+    [data-composition-id="scene-6"] .ref b { position: absolute; inset: 0; background: linear-gradient(120deg, rgba(255,255,255,.10), rgba(255,255,255,0) 34%); }
+    [data-composition-id="scene-6"] .tap { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55), rgba(255,255,255,.15) 60%, transparent 70%); border: 2px solid rgba(255,255,255,.7); z-index: 7; opacity: 0; }
+    [data-composition-id="scene-6"] .sol { position: absolute; width: 760px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.85), transparent); }
+    [data-composition-id="scene-6"] .flot { position: absolute; filter: drop-shadow(0 40px 50px rgba(0,0,0,.7)) drop-shadow(0 10px 14px rgba(0,0,0,.5)); }
+    [data-composition-id="scene-6"] .verre { position: absolute; background: rgba(34,24,21,.74); border: 1px solid rgba(255,244,230,.16); border-radius: 30px; box-shadow: 0 40px 80px rgba(0,0,0,.6); color: #fff4e6; font-family: "Inter", sans-serif; }
+    [data-composition-id="scene-6"] .lueur { position: absolute; left: -200px; top: -200px; width: 1480px; height: 2320px; background: radial-gradient(closest-side, rgba(255,214,140,.55), rgba(227,38,43,.2) 45%, transparent 75%); mix-blend-mode: screen; opacity: 0; }
+    [data-composition-id="scene-6"] .part { position: absolute; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="scene-6" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-6-cadre" data-start="0" data-duration="6.0">
+      <div class="fond"></div><div class="bokeh" id="s6-bk"></div><div class="faisceau" id="s6-fx"></div>
+      <div class="sol" style="left:160px;top:1640px"></div>
+      <div class="plein" id="s6-grp"><div class="persp" id="s6-a"><div class="tel" id="s6-a-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s6-a-e"><img id="s6-a-i" src="assets/ecrans/carte-long.jpg" alt="" style="height:1500px"></div><div class="ilot"></div><div class="ref"><b></b><i id="s6-a-r" data-layout-allow-overflow></i></div></div></div><div class="persp" id="s6-e"><div class="tel" id="s6-e-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s6-e-e"><img id="s6-e-i" src="assets/ecrans/wa-1.jpg" alt="" style=""></div><div class="ilot"></div><div class="ref"><b></b><i id="s6-e-r" data-layout-allow-overflow></i></div></div></div><div class="persp" id="s6-b"><div class="tel" id="s6-b-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s6-b-e"><img id="s6-b-i" src="assets/ecrans/perso-6.jpg" alt="" style=""></div><div class="ilot"></div><div class="ref"><b></b><i id="s6-b-r" data-layout-allow-overflow></i></div></div></div><div class="persp" id="s6-d"><div class="tel" id="s6-d-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s6-d-e"><img id="s6-d-i" src="assets/ecrans/panier.jpg" alt="" style=""></div><div class="ilot"></div><div class="ref"><b></b><i id="s6-d-r" data-layout-allow-overflow></i></div></div></div><div class="persp" id="s6-c"><div class="tel" id="s6-c-t"><span class="bt1"></span><span class="bt2"></span><div class="ecr" id="s6-c-e"><img id="s6-c-i" src="assets/ecrans/accueil.jpg" alt="" style=""></div><div class="ilot"></div><div class="ref"><b></b><i id="s6-c-r" data-layout-allow-overflow></i></div></div></div></div>
+      <div class="plein" id="s6-parts" style="opacity:0"><div class="part" id="p6-0" style="left:644px;top:577px;width:5.8px;height:5.8px;background:#f7c21a;box-shadow:0 0 17px 6px #f7c21a88"></div><div class="part" id="p6-1" style="left:164px;top:550px;width:8.8px;height:8.8px;background:#ffb347;box-shadow:0 0 26px 9px #ffb34788"></div><div class="part" id="p6-2" style="left:806px;top:665px;width:8.9px;height:8.9px;background:#e3262b;box-shadow:0 0 27px 9px #e3262b88"></div><div class="part" id="p6-3" style="left:785px;top:368px;width:3.2px;height:3.2px;background:#fff1c4;box-shadow:0 0 10px 3px #fff1c488"></div><div class="part" id="p6-4" style="left:341px;top:253px;width:6.1px;height:6.1px;background:#f7c21a;box-shadow:0 0 18px 6px #f7c21a88"></div><div class="part" id="p6-5" style="left:957px;top:746px;width:3.8px;height:3.8px;background:#ffb347;box-shadow:0 0 12px 4px #ffb34788"></div><div class="part" id="p6-6" style="left:776px;top:380px;width:9.4px;height:9.4px;background:#e3262b;box-shadow:0 0 28px 9px #e3262b88"></div><div class="part" id="p6-7" style="left:202px;top:1055px;width:5.4px;height:5.4px;background:#fff1c4;box-shadow:0 0 16px 5px #fff1c488"></div><div class="part" id="p6-8" style="left:63px;top:1011px;width:5.1px;height:5.1px;background:#f7c21a;box-shadow:0 0 15px 5px #f7c21a88"></div><div class="part" id="p6-9" style="left:346px;top:466px;width:10.3px;height:10.3px;background:#ffb347;box-shadow:0 0 31px 10px #ffb34788"></div><div class="part" id="p6-10" style="left:127px;top:953px;width:4.0px;height:4.0px;background:#e3262b;box-shadow:0 0 12px 4px #e3262b88"></div><div class="part" id="p6-11" style="left:454px;top:1101px;width:9.7px;height:9.7px;background:#fff1c4;box-shadow:0 0 29px 10px #fff1c488"></div><div class="part" id="p6-12" style="left:163px;top:1155px;width:6.0px;height:6.0px;background:#f7c21a;box-shadow:0 0 18px 6px #f7c21a88"></div><div class="part" id="p6-13" style="left:630px;top:606px;width:3.4px;height:3.4px;background:#ffb347;box-shadow:0 0 10px 3px #ffb34788"></div><div class="part" id="p6-14" style="left:96px;top:227px;width:6.5px;height:6.5px;background:#e3262b;box-shadow:0 0 20px 7px #e3262b88"></div><div class="part" id="p6-15" style="left:499px;top:1071px;width:6.4px;height:6.4px;background:#fff1c4;box-shadow:0 0 19px 6px #fff1c488"></div><div class="part" id="p6-16" style="left:127px;top:532px;width:6.9px;height:6.9px;background:#f7c21a;box-shadow:0 0 21px 7px #f7c21a88"></div><div class="part" id="p6-17" style="left:357px;top:370px;width:4.1px;height:4.1px;background:#ffb347;box-shadow:0 0 12px 4px #ffb34788"></div><div class="part" id="p6-18" style="left:514px;top:945px;width:6.1px;height:6.1px;background:#e3262b;box-shadow:0 0 18px 6px #e3262b88"></div><div class="part" id="p6-19" style="left:885px;top:1021px;width:4.2px;height:4.2px;background:#fff1c4;box-shadow:0 0 13px 4px #fff1c488"></div><div class="part" id="p6-20" style="left:802px;top:537px;width:6.5px;height:6.5px;background:#f7c21a;box-shadow:0 0 19px 6px #f7c21a88"></div><div class="part" id="p6-21" style="left:355px;top:475px;width:5.2px;height:5.2px;background:#ffb347;box-shadow:0 0 16px 5px #ffb34788"></div><div class="part" id="p6-22" style="left:564px;top:1055px;width:5.0px;height:5.0px;background:#e3262b;box-shadow:0 0 15px 5px #e3262b88"></div><div class="part" id="p6-23" style="left:902px;top:719px;width:10.4px;height:10.4px;background:#fff1c4;box-shadow:0 0 31px 10px #fff1c488"></div><div class="part" id="p6-24" style="left:701px;top:958px;width:7.4px;height:7.4px;background:#f7c21a;box-shadow:0 0 22px 7px #f7c21a88"></div><div class="part" id="p6-25" style="left:434px;top:275px;width:6.6px;height:6.6px;background:#ffb347;box-shadow:0 0 20px 7px #ffb34788"></div><div class="part" id="p6-26" style="left:472px;top:1026px;width:3.1px;height:3.1px;background:#e3262b;box-shadow:0 0 9px 3px #e3262b88"></div><div class="part" id="p6-27" style="left:234px;top:773px;width:4.7px;height:4.7px;background:#fff1c4;box-shadow:0 0 14px 5px #fff1c488"></div><div class="part" id="p6-28" style="left:454px;top:559px;width:4.9px;height:4.9px;background:#f7c21a;box-shadow:0 0 15px 5px #f7c21a88"></div><div class="part" id="p6-29" style="left:496px;top:1072px;width:9.2px;height:9.2px;background:#ffb347;box-shadow:0 0 28px 9px #ffb34788"></div><div class="part" id="p6-30" style="left:499px;top:483px;width:10.4px;height:10.4px;background:#e3262b;box-shadow:0 0 31px 10px #e3262b88"></div><div class="part" id="p6-31" style="left:184px;top:1044px;width:3.5px;height:3.5px;background:#fff1c4;box-shadow:0 0 10px 3px #fff1c488"></div><div class="part" id="p6-32" style="left:480px;top:552px;width:9.3px;height:9.3px;background:#f7c21a;box-shadow:0 0 28px 9px #f7c21a88"></div><div class="part" id="p6-33" style="left:890px;top:297px;width:5.2px;height:5.2px;background:#ffb347;box-shadow:0 0 15px 5px #ffb34788"></div><div class="part" id="p6-34" style="left:459px;top:742px;width:5.6px;height:5.6px;background:#e3262b;box-shadow:0 0 17px 6px #e3262b88"></div><div class="part" id="p6-35" style="left:954px;top:553px;width:8.9px;height:8.9px;background:#fff1c4;box-shadow:0 0 27px 9px #fff1c488"></div><div class="part" id="p6-36" style="left:410px;top:1215px;width:3.4px;height:3.4px;background:#f7c21a;box-shadow:0 0 10px 3px #f7c21a88"></div><div class="part" id="p6-37" style="left:93px;top:259px;width:4.3px;height:4.3px;background:#ffb347;box-shadow:0 0 13px 4px #ffb34788"></div><div class="part" id="p6-38" style="left:735px;top:1149px;width:4.3px;height:4.3px;background:#e3262b;box-shadow:0 0 13px 4px #e3262b88"></div><div class="part" id="p6-39" style="left:169px;top:454px;width:10.1px;height:10.1px;background:#fff1c4;box-shadow:0 0 30px 10px #fff1c488"></div></div>
+      <div class="abs" id="s6-halo" style="left:104px;top:180px;width:800px;height:800px;border-radius:50%;background:radial-gradient(closest-side,rgba(227,38,43,.45),rgba(247,194,26,.1) 55%,transparent);opacity:0"></div>
+      <div class="abs" id="s6-logo" style="left:331px;top:296px;width:346px;height:360px;opacity:0">
+        <img src="assets/img/logo-banav-food.png" alt="" style="width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 30px 60px rgba(0,0,0,.8))">
+        <div class="plein" style="-webkit-mask-image:url(assets/img/logo-banav-food.png);mask-image:url(assets/img/logo-banav-food.png);-webkit-mask-size:100% 100%;mask-size:100% 100%;overflow:hidden">
+          <div class="abs" id="s6-balai" data-layout-allow-overflow style="left:-300px;top:-100px;width:220px;height:900px;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent)"></div></div></div>
+      <div class="bloc" id="s6-bd" style="top:690px;opacity:0"><div class="ui" style="font-size:28px;color:#fff4e6;letter-spacing:.2em">Votre plateforme de commande</div><div class="an" style="font-size:104px;margin-top:10px"><em><span class="ch">B</span><span class="ch">I</span><span class="ch">E</span><span class="ch">N</span><span class="ch">T</span><span class="ch">Ô</span><span class="ch">T</span></em></div><div class="an" style="font-size:104px"><em><span class="ch">D</span><span class="ch">I</span><span class="ch">S</span><span class="ch">P</span><span class="ch">O</span><span class="ch">N</span><span class="ch">I</span><span class="ch">B</span><span class="ch">L</span><span class="ch">E</span></em></div></div>
+      <div class="bloc" id="s6-sn" style="top:1060px;opacity:0"><div style="display:inline-flex;align-items:center;gap:18px;height:84px;padding:0 34px;border-radius:42px;background:#fffc00;color:#111;font-family:Inter;font-weight:800;font-size:30px;letter-spacing:.02em;box-shadow:0 24px 50px rgba(0,0,0,.55)">
+        <svg viewBox="0 0 24 24" width="38" height="38"><path fill="#111" d="M12 2.2c2.9 0 5.2 2.2 5.2 5.4v2.3l1.6-.5c.5-.1 1 .3.8.8-.2.6-1.5.9-2.2 1.3.4 1.4 1.9 3.3 3.8 3.8.4.1.4.6.1.8-.6.4-1.7.5-2 .8-.2.3 0 .9-.4 1.1-.7.2-1.6-.2-2.7.3-1 .4-2 1.6-4.2 1.6s-3.2-1.2-4.2-1.6c-1.1-.5-2-.1-2.7-.3-.4-.2-.2-.8-.4-1.1-.3-.3-1.4-.4-2-.8-.3-.2-.3-.7.1-.8 1.9-.5 3.4-2.4 3.8-3.8-.7-.4-2-.7-2.2-1.3-.2-.5.3-.9.8-.8l1.6.5V7.6c0-3.2 2.3-5.4 5.2-5.4z"/></svg>
+        SNAPCHAT : BANAVFOOD06</div></div>
+      <div class="bloc" id="s6-t" style="top:304px"><div class="an" style="font-size:82px"><span class="ch">L</span><span class="ch">A</span> <span class="ch">C</span><span class="ch">O</span><span class="ch">M</span><span class="ch">M</span><span class="ch">A</span><span class="ch">N</span><span class="ch">D</span><span class="ch">E</span> <span class="ch">P</span><span class="ch">A</span><span class="ch">S</span><span class="ch">S</span><span class="ch">E</span></div><div class="an" style="font-size:82px"><em><span class="ch">A</span><span class="ch">U</span> <span class="ch">N</span><span class="ch">I</span><span class="ch">V</span><span class="ch">E</span><span class="ch">A</span><span class="ch">U</span> <span class="ch">S</span><span class="ch">U</span><span class="ch">P</span><span class="ch">É</span><span class="ch">R</span><span class="ch">I</span><span class="ch">E</span><span class="ch">U</span><span class="ch">R</span><span class="ch">.</span></em></div><div class="filet" id="s6-t-f"></div></div>
+      <div class="lueur" id="scene-6-lu"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#scene-6-cadre", { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo("#scene-6-lu", { opacity: 0.9 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0.05);
+    tl.fromTo("#s6-fx", { rotation: -6 }, { rotation: 6, duration: 6, ease: "none" }, 0);
+    tl.fromTo("#s6-bk", { y: 0 }, { y: -140, duration: 6, ease: "none" }, 0);
+    tl.fromTo("#s6-a", { x: -380, y: 1160, scale: 0.627, opacity: 0 }, { x: -380, y: 220, scale: 0.673, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.58);
+    tl.to("#s6-a", { y: 180, duration: 1.42, ease: "sine.inOut" }, 1.78);
+    tl.fromTo("#s6-a-t", { rotationY: 54, rotationX: 14, transformPerspective: 2400 }, { rotationY: 34, rotationX: 6, duration: 3.0, ease: "power2.out" }, 0.58);
+    tl.fromTo("#s6-e", { x: 380, y: 1160, scale: 0.627, opacity: 0 }, { x: 380, y: 220, scale: 0.673, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.46);
+    tl.to("#s6-e", { y: 150, duration: 1.54, ease: "sine.inOut" }, 1.66);
+    tl.fromTo("#s6-e-t", { rotationY: -54, rotationX: 14, transformPerspective: 2400 }, { rotationY: -34, rotationX: 6, duration: 3.0, ease: "power2.out" }, 0.46);
+    tl.fromTo("#s6-b", { x: -205, y: 1120, scale: 0.779, opacity: 0 }, { x: -205, y: 180, scale: 0.836, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.34);
+    tl.to("#s6-b", { y: 140, duration: 1.66, ease: "sine.inOut" }, 1.54);
+    tl.fromTo("#s6-b-t", { rotationY: 32, rotationX: 14, transformPerspective: 2400 }, { rotationY: 20, rotationX: 6, duration: 3.0, ease: "power2.out" }, 0.34);
+    tl.fromTo("#s6-d", { x: 205, y: 1120, scale: 0.779, opacity: 0 }, { x: 205, y: 180, scale: 0.836, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.22);
+    tl.to("#s6-d", { y: 110, duration: 1.78, ease: "sine.inOut" }, 1.42);
+    tl.fromTo("#s6-d-t", { rotationY: -32, rotationX: 14, transformPerspective: 2400 }, { rotationY: -20, rotationX: 6, duration: 3.0, ease: "power2.out" }, 0.22);
+    tl.fromTo("#s6-c", { x: 0, y: 1100, scale: 0.950, opacity: 0 }, { x: 0, y: 160, scale: 1.020, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.10);
+    tl.to("#s6-c", { y: 120, duration: 1.90, ease: "sine.inOut" }, 1.30);
+    tl.fromTo("#s6-c-t", { rotationY: 0, rotationX: 14, transformPerspective: 2400 }, { rotationY: 0, rotationX: 6, duration: 3.0, ease: "power2.out" }, 0.10);
+    tl.fromTo("#s6-c-r", { x: 0 }, { x: 900, duration: 1.4, ease: "power2.inOut" }, 1.3);
+    tl.to("#s6-grp", { scale: 0.7, y: 260, opacity: 0, duration: 0.7, ease: "power3.in" }, 2.85);
+    tl.to("#s6-t", { opacity: 0, y: -40, duration: 0.4, ease: "power2.in" }, 2.85);
+    tl.fromTo("#s6-parts", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 3.0);
+    tl.fromTo("#p6-0", { x: 0, y: 80 }, { x: 40, y: -352, duration: 2.57, ease: "sine.out" }, 3.33);
+    tl.fromTo("#p6-1", { x: 0, y: 80 }, { x: -96, y: -495, duration: 2.39, ease: "sine.out" }, 3.51);
+    tl.fromTo("#p6-2", { x: 0, y: 80 }, { x: 85, y: -502, duration: 2.38, ease: "sine.out" }, 3.52);
+    tl.fromTo("#p6-3", { x: 0, y: 80 }, { x: 79, y: -232, duration: 2.73, ease: "sine.out" }, 3.17);
+    tl.fromTo("#p6-4", { x: 0, y: 80 }, { x: -46, y: -365, duration: 2.56, ease: "sine.out" }, 3.34);
+    tl.fromTo("#p6-5", { x: 0, y: 80 }, { x: 128, y: -260, duration: 2.69, ease: "sine.out" }, 3.21);
+    tl.fromTo("#p6-6", { x: 0, y: 80 }, { x: 77, y: -523, duration: 2.36, ease: "sine.out" }, 3.54);
+    tl.fromTo("#p6-7", { x: 0, y: 80 }, { x: -85, y: -334, duration: 2.60, ease: "sine.out" }, 3.30);
+    tl.fromTo("#p6-8", { x: 0, y: 80 }, { x: -125, y: -320, duration: 2.61, ease: "sine.out" }, 3.29);
+    tl.fromTo("#p6-9", { x: 0, y: 80 }, { x: -45, y: -566, duration: 2.30, ease: "sine.out" }, 3.60);
+    tl.fromTo("#p6-10", { x: 0, y: 80 }, { x: -107, y: -265, duration: 2.68, ease: "sine.out" }, 3.22);
+    tl.fromTo("#p6-11", { x: 0, y: 80 }, { x: -14, y: -538, duration: 2.34, ease: "sine.out" }, 3.56);
+    tl.fromTo("#p6-12", { x: 0, y: 80 }, { x: -96, y: -363, duration: 2.56, ease: "sine.out" }, 3.34);
+    tl.fromTo("#p6-13", { x: 0, y: 80 }, { x: 36, y: -239, duration: 2.72, ease: "sine.out" }, 3.18);
+    tl.fromTo("#p6-14", { x: 0, y: 80 }, { x: -115, y: -386, duration: 2.53, ease: "sine.out" }, 3.37);
+    tl.fromTo("#p6-15", { x: 0, y: 80 }, { x: -1, y: -380, duration: 2.54, ease: "sine.out" }, 3.36);
+    tl.fromTo("#p6-16", { x: 0, y: 80 }, { x: -106, y: -404, duration: 2.51, ease: "sine.out" }, 3.39);
+    tl.fromTo("#p6-17", { x: 0, y: 80 }, { x: -42, y: -274, duration: 2.67, ease: "sine.out" }, 3.23);
+    tl.fromTo("#p6-18", { x: 0, y: 80 }, { x: 3, y: -365, duration: 2.56, ease: "sine.out" }, 3.34);
+    tl.fromTo("#p6-19", { x: 0, y: 80 }, { x: 108, y: -279, duration: 2.67, ease: "sine.out" }, 3.23);
+    tl.fromTo("#p6-20", { x: 0, y: 80 }, { x: 84, y: -386, duration: 2.53, ease: "sine.out" }, 3.37);
+    tl.fromTo("#p6-21", { x: 0, y: 80 }, { x: -42, y: -327, duration: 2.61, ease: "sine.out" }, 3.29);
+    tl.fromTo("#p6-22", { x: 0, y: 80 }, { x: 17, y: -314, duration: 2.62, ease: "sine.out" }, 3.28);
+    tl.fromTo("#p6-23", { x: 0, y: 80 }, { x: 113, y: -572, duration: 2.30, ease: "sine.out" }, 3.60);
+    tl.fromTo("#p6-24", { x: 0, y: 80 }, { x: 56, y: -431, duration: 2.47, ease: "sine.out" }, 3.43);
+    tl.fromTo("#p6-25", { x: 0, y: 80 }, { x: -20, y: -392, duration: 2.52, ease: "sine.out" }, 3.38);
+    tl.fromTo("#p6-26", { x: 0, y: 80 }, { x: -9, y: -227, duration: 2.73, ease: "sine.out" }, 3.17);
+    tl.fromTo("#p6-27", { x: 0, y: 80 }, { x: -76, y: -300, duration: 2.64, ease: "sine.out" }, 3.26);
+    tl.fromTo("#p6-28", { x: 0, y: 80 }, { x: -14, y: -310, duration: 2.63, ease: "sine.out" }, 3.27);
+    tl.fromTo("#p6-29", { x: 0, y: 80 }, { x: -2, y: -517, duration: 2.37, ease: "sine.out" }, 3.53);
+    tl.fromTo("#p6-30", { x: 0, y: 80 }, { x: -2, y: -571, duration: 2.30, ease: "sine.out" }, 3.60);
+    tl.fromTo("#p6-31", { x: 0, y: 80 }, { x: -91, y: -243, duration: 2.71, ease: "sine.out" }, 3.19);
+    tl.fromTo("#p6-32", { x: 0, y: 80 }, { x: -7, y: -521, duration: 2.36, ease: "sine.out" }, 3.54);
+    tl.fromTo("#p6-33", { x: 0, y: 80 }, { x: 109, y: -323, duration: 2.61, ease: "sine.out" }, 3.29);
+    tl.fromTo("#p6-34", { x: 0, y: 80 }, { x: -13, y: -342, duration: 2.59, ease: "sine.out" }, 3.31);
+    tl.fromTo("#p6-35", { x: 0, y: 80 }, { x: 127, y: -502, duration: 2.38, ease: "sine.out" }, 3.52);
+    tl.fromTo("#p6-36", { x: 0, y: 80 }, { x: -27, y: -241, duration: 2.71, ease: "sine.out" }, 3.19);
+    tl.fromTo("#p6-37", { x: 0, y: 80 }, { x: -116, y: -283, duration: 2.66, ease: "sine.out" }, 3.24);
+    tl.fromTo("#p6-38", { x: 0, y: 80 }, { x: 65, y: -282, duration: 2.66, ease: "sine.out" }, 3.24);
+    tl.fromTo("#p6-39", { x: 0, y: 80 }, { x: -95, y: -555, duration: 2.32, ease: "sine.out" }, 3.58);
+    tl.fromTo("#s6-halo", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1.1, duration: 1.2, ease: "power2.out" }, 3.0);
+    tl.fromTo("#s6-logo", { opacity: 0, scale: 0.6, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 1.0, ease: "expo.out" }, 3.05);
+    tl.to("#s6-logo", { scale: 1.05, duration: 1.95, ease: "none" }, 4.05);
+    tl.fromTo("#s6-balai", { x: 0 }, { x: 1100, duration: 1.0, ease: "power2.inOut" }, 3.7);
+    tl.fromTo("#s6-bd", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 3.45);
+    tl.fromTo("#s6-bd .ch", { opacity: 0, y: 40, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "expo.out", stagger: 0.03 }, 3.45);
+    tl.fromTo("#s6-sn", { opacity: 0, scale: 0.7, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)" }, 3.85);
+    tl.fromTo("#s6-t .ch", { opacity: 0, y: 46, scale: 0.85 }, { opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "expo.out", stagger: 0.028 }, 0.45);
+    tl.fromTo("#s6-t-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.out" }, 0.8500000000000001);
+    window.__timelines["scene-6"] = tl;
+  </script>
+</template>
