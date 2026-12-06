@@ -305,7 +305,7 @@
       sc.construire();
       sc.pret = true;
       sc.maj(0);
-      await renderer.compileAsync(sc.scene, sc.camera);
+      renderer.compile(sc.scene, sc.camera); // compilation synchrone : pas besoin de KHR_parallel_shader_compile
     }
   };
 })();

@@ -4,7 +4,7 @@
   const T = window.THREE, BF = window.BF, E = BF.ease;
   const S = {scene: new T.Scene(), camera: BF.camera(42)};
   BF.scenes.s5 = S;
-  const N = 8, RAYON = 3.7;
+  const N = Math.max(5, Math.min(8, BF.produits().length || 8)), RAYON = 3.7; // pas de doublon voisin dans l'anneau
 
   S.construire = () => {
     const sc = S.scene;

@@ -67,7 +67,7 @@
     const arr = E.outExpo(BF.prog(t, t0 - 0.05, t0 + 0.45));
     const cote = i % 2 ? -1 : 1;
     cam.position.set(x + cote * BF.lerp(5, 1.4, arr) - cote * l * 0.6, BF.lerp(2.2, 2.6, l), BF.lerp(9.5, 8.0, E.out(l)));
-    cam.lookAt(x, 2.15, 0);
+    cam.lookAt(x, 3.35, 0); // cadrage abaissé : le titre de la scène occupe le haut de l'écran
     cam.rotation.z += cote * (1 - arr) * 0.08;
     // projecteur : s'allume à chaque révélation
     const on = E.out(BF.prog(t, t0, t0 + 0.25));

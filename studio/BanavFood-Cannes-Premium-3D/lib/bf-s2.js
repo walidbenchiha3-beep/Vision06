@@ -70,7 +70,7 @@
     S.cartes = sel.map((p, i) => {
       const c = BF.carte(p.tex, 1.7, 2.1, {reflet: false});
       c.position.copy(S.cannes); sc.add(c);
-      if (p.nom) { const n = BF.spriteTexte(p.nom.toUpperCase(), {taille: 70, police: 'Anton', largeur: 1024, hauteur: 128}); n.scale.multiplyScalar(0.45); n.position.y = -1.35; c.add(n); }
+      if (p.nom) { const n = BF.spriteTexte(p.nom.toUpperCase(), {taille: 70, police: 'Anton', largeur: 1024, hauteur: 128}); n.scale.multiplyScalar(0.34); n.position.y = -1.3; c.add(n); }
       return c;
     });
     S.poussiere = BF.poussiere(220, [16, 8, 16], BF.couleurs.or, 0.08); S.poussiere.position.copy(S.cannes); sc.add(S.poussiere);
@@ -86,7 +86,7 @@
       const k = i === 0 ? BF.prog(t, 0, 0.5) : BF.prog(t, 2.4, 2.9);
       const pul = (t * 1.2 + i * 0.5) % 1;
       r.userData.anneau.scale.setScalar(1 + pul * 3); r.userData.anneau.material.opacity = (1 - pul) * k;
-      r.userData.col.scale.y = Math.max(0.001, E.outBack(k)); r.userData.et.material.opacity = k;
+      r.userData.col.scale.y = Math.max(0.001, E.outBack(k)); r.userData.et.material.opacity = k * (i === 1 ? 1 - BF.prog(t, 3.0, 3.5) : 1); // l'étiquette CANNES s'efface quand les cartes montent
     });
     // Caméra : départ serré sur Lyon, suit l'arc, puis plonge sur Cannes
     const suivi = E.inOut(BF.prog(t, 0.2, 2.9));
@@ -95,13 +95,13 @@
     const dist = BF.lerp(BF.lerp(9, 13, Math.sin(suivi * Math.PI)), 7.5, plonge);
     const haut = BF.lerp(BF.lerp(7, 9, Math.sin(suivi * Math.PI)), 3.2, plonge);
     cam.position.set(foyer.x + 0.6 - plonge * 0.6, haut, foyer.z + dist);
-    const cible = foyer.clone(); cible.y += plonge * 1.8; cible.x += 0.3;
+    const cible = foyer.clone(); cible.y += plonge * 3.0; // cartes plus bas : le titre garde le haut de l'écran cible.x += 0.3;
     cam.lookAt(cible);
     // Cartes : s'élèvent en éventail sur « spécialité » (2,64 s)
     S.cartes.forEach((c, i) => {
       const k = E.outBack(BF.prog(t, 2.9 + i * 0.18, 3.8 + i * 0.18));
       const ang = (i - 1) * 0.55;
-      c.position.set(S.cannes.x + Math.sin(ang) * 2.2 * k, 0.6 + k * 2.1 + Math.sin(t * 1.6 + i) * 0.06, S.cannes.z + 0.6 - Math.cos(ang) * 0.5 * k);
+      c.position.set(S.cannes.x + Math.sin(ang) * 2.9 * k, 0.6 + k * 2.1 + Math.sin(t * 1.6 + i) * 0.06, S.cannes.z + 0.6 - Math.cos(ang) * 0.5 * k);
       c.rotation.set(0, -ang * 0.7 + Math.sin(t * 0.8 + i) * 0.05, (i - 1) * -0.06);
       c.scale.setScalar(Math.max(0.001, k));
     });

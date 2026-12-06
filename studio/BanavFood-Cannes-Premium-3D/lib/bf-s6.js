@@ -86,7 +86,7 @@
   function scooter() {
     const g = new T.Group();
     const peinture = new T.MeshStandardMaterial({color: 0xf2efe9, roughness: 0.3, metalness: 0.2});
-    const accent = new T.MeshStandardMaterial({color: 0xff6a2b, roughness: 0.35, metalness: 0.2});
+    const accent = new T.MeshStandardMaterial({color: 0x161214, roughness: 0.35, metalness: 0.2});
     const noir = new T.MeshStandardMaterial({color: 0x111113, roughness: 0.5, metalness: 0.4});
     const roue = (z) => { const r = new T.Group(); const pneu = new T.Mesh(new T.TorusGeometry(0.32, 0.11, 12, 32), noir); pneu.rotation.y = Math.PI / 2; r.add(pneu);
       const jante = new T.Mesh(new T.CylinderGeometry(0.2, 0.2, 0.12, 16), new T.MeshStandardMaterial({color: 0x888890, metalness: 0.9, roughness: 0.25})); jante.rotation.z = Math.PI / 2; r.add(jante); r.position.set(0, 0.42, z); g.add(r); return r; };
@@ -101,9 +101,16 @@
     const halo = BF.halo(0xffe6b0, 1.3, 0.9); halo.position.set(0, 1.35, 0.95); g.add(halo);
     const feu = BF.halo(0xff3020, 0.6, 0.9); feu.position.set(0, 1.0, -1.05); g.add(feu);
     // top-case de livraison aux couleurs de la marque
-    const tex = BF.canvasTex(512, 512, (c, w) => { c.fillStyle = '#ff6a2b'; c.fillRect(0, 0, w, w); c.fillStyle = '#0b0806'; c.font = '150px Anton'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('BANAV', w / 2, w * 0.38); c.fillText('FOOD', w / 2, w * 0.68); });
-    const box = new T.Mesh(new T.BoxGeometry(0.62, 0.6, 0.62), [accent, accent, accent, accent, new T.MeshStandardMaterial({map: tex, roughness: 0.4}), new T.MeshStandardMaterial({map: tex, roughness: 0.4})]);
-    box.position.set(0, 1.62, -0.78); box.rotation.y = Math.PI / 2; g.add(box);
+    // top-case noir avec le logo officiel (comme sur la carte du restaurant)
+    const logoT = window.BF_MARQUE && BF.textures[window.BF_MARQUE.logo];
+    const tex = BF.canvasTex(512, 512, (c, w) => {
+      c.fillStyle = '#141012'; c.fillRect(0, 0, w, w);
+      if (logoT && logoT.image) c.drawImage(logoT.image, w * 0.06, w * 0.06, w * 0.88, w * 0.88);
+      else { c.fillStyle = '#f5b841'; c.font = '150px Anton'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('BANAV', w / 2, w * 0.38); c.fillText('FOOD', w / 2, w * 0.68); }
+    });
+    const mLogo = new T.MeshStandardMaterial({map: tex, roughness: 0.4});
+    const box = new T.Mesh(new T.BoxGeometry(0.48, 0.46, 0.48), [mLogo, mLogo, mLogo, accent, mLogo, mLogo]); // logo visible de dos, de dessus et de côté
+    box.position.set(0, 1.5, -0.78); box.rotation.y = Math.PI / 2; g.add(box);
     // pilote stylisé (casque et veste, sans visage)
     const veste = new T.MeshStandardMaterial({color: 0x1a1a1f, roughness: 0.7});
     const torse = new T.Mesh(new T.CapsuleGeometry(0.22, 0.45, 6, 12), veste); torse.position.set(0, 1.55, -0.25); torse.rotation.x = 0.35; g.add(torse);
