@@ -13,7 +13,7 @@ from scipy import signal
 from scipy.io import wavfile
 
 SR = 48000
-DUREE = 46.6
+DUREE = 46.6  # remplacé plus bas par montage.json
 ICI = os.path.dirname(os.path.abspath(__file__))
 SORTIE = os.path.join(ICI, '..', 'audio', 'sfx', 'sfx.wav')
 rng = np.random.default_rng(606)  # graine fixe → fichier identique à chaque génération
@@ -198,69 +198,18 @@ def scooter(d=2.6):
     return s / np.max(np.abs(s))
 
 
-# ---------- placement (temps globaux en secondes) ----------
-DEB = {'s1': 0, 's2': 5.3, 's3': 11.9, 's4': 17.2, 's5': 27.4, 's6': 33.6, 's7': 42.0}
-TRANS = [5.3, 11.9, 17.2, 27.4, 33.6, 42.0]
-
-# S1 — ouverture : montée, survol drone, apparition de la marque sur « Banav Food » (2,12 s)
-poser(montee(1.3), 0.0, -14)
-poser(souffle(1.4, 200, 1800, 0.6), 0.6, -17, -0.3)
-poser(impact(1.6), 2.08, -12)
-poser(scintillement(1.8), 2.1, -21)
-
-# Transitions : souffle centré sur chaque raccord, alterné gauche/droite
-for k, a in enumerate(TRANS):
-    poser(souffle(0.9, 250, 3600, 0.62), a - 0.6, -15, -0.4 if k % 2 else 0.4)
-
-# S2 — carte : repère Lyon, tracé de l'arc, repère Cannes, cartes qui montent
-s = DEB['s2']
-poser(ping(1046.5), s + 0.05, -22, -0.3)
-poser(souffle(2.3, 500, 2200, 0.5), s + 0.3, -27, 0.0)
-poser(ping(1568), s + 2.42, -20, 0.3)
-for i in range(3):
-    poser(souffle(0.45, 900, 4200, 0.5), s + 2.9 + i * 0.18, -24, (i - 1) * 0.5)
-
-# S3 — nouveautés : projecteur + scintillement à chaque révélation, filé de caméra
-s = DEB['s3']
-for k, r in enumerate([0.35, 1.85, 3.35]):
-    poser(souffle(0.5, 600, 3000, 0.4), s + r - 0.12, -22, 0.5 if k % 2 else -0.5)
-    poser(clunk(), s + r, -19)
-    poser(scintillement(1.0, 3200, 6), s + r + 0.55, -26)
-
-# S4 — pizza boisée : projecteur, lit de crépitement, poussée sur « pizza boisée », impact
-s = DEB['s4']
-poser(clunk(), s + 0.85, -14)
-poser(gresillement(8.6), s + 1.2, -34)
-poser(souffle(0.8, 300, 2600, 0.7), s + 3.4, -16)
-poser(impact(1.8, 110, 40), s + 3.95, -11)
-poser(scintillement(1.6, 2400, 8), s + 7.95, -23)
-
-# S5 — carrousel : petit cran à chaque rotation (toutes les 0,72 s)
-s = DEB['s5']
-poser(souffle(1.0, 300, 2000, 0.5), s + 0.1, -22)
-k = 0
-while k * 0.72 < 6.0:
-    poser(clic(0.03, 2400), s + k * 0.72 + 0.05, -27, 0.2 if k % 2 else -0.2)
-    k += 1
-
-# S6 — téléphone : saisie de banavfood06, résultat, ajout, conversation, envoi, scooter
-s = DEB['s6']
-poser(souffle(0.8, 300, 2400, 0.6), s + 0.0, -18)
-for k in range(1, 12):
-    poser(clic(0.03, 3800 + (k % 3) * 300), s + 1.2 + k * 2.6 / 11 - 0.02, -25)
-poser(pop(), s + 4.05, -20)
-poser(clic(0.04, 2600), s + 4.7, -18)
-poser(carillon(), s + 4.85, -22)
-poser(souffle(0.45, 800, 3500, 0.5), s + 5.25, -24, 0.4)
-poser(souffle(0.35, 1500, 6000, 0.3), s + 6.05, -22, 0.2)
-poser(scooter(2.8), s + 6.6, -17)
-
-# S7 — final : impact, scintillement, apparition des textes, étincelle finale
-s = DEB['s7']
-poser(impact(1.6, 80, 36), s + 0.05, -13)
-poser(scintillement(2.0, 2200, 10), s + 0.1, -21)
-poser(pop(0.16, 600, 1300), s + 0.95, -24)
-poser(scintillement(1.4, 3400, 7), s + 3.25, -25)
+# ---------- placement : repères écrits par scripts/construire_v2.py ----------
+import json  # noqa: E402
+MONT = json.load(open(os.path.join(ICI, '..', 'audio', 'montage.json')))
+DUREE = MONT['total']
+N = int(SR * DUREE)
+bus = np.zeros((N, 2))
+SONS = {'souffle': lambda: souffle(0.9, 250, 3600, 0.62), 'souffle_court': lambda: souffle(0.5, 600, 3400, 0.45),
+        'souffle_doux': lambda: souffle(0.7, 300, 1800, 0.5), 'montee': lambda: montee(1.2), 'impact': lambda: impact(1.5),
+        'scintille': lambda: scintillement(1.5), 'ping': lambda: ping(1046.5), 'pop': lambda: pop(), 'clic': lambda: clic(0.03, 3600),
+        'tic': lambda: clic(0.04, 2200), 'clunk': lambda: clunk(), 'gresille': lambda: gresillement(9.0)}
+for c in json.load(open(os.path.join(ICI, '..', 'audio', 'cues.json'))):
+    poser(SONS[c['type']](), max(0.0, c['t']), c['gain'], c['pan'])
 
 # ---------- finition ----------
 bus = passe_haut(bus.T, 30).T            # pas de sub inutile

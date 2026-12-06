@@ -1,0 +1,107 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-4"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-4"] .abs { position: absolute; }
+    [data-composition-id="scene-4"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-4"] .bloc { position: absolute; left: 195px; width: 690px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-4"] .l { display: block; overflow: hidden; padding: 0.14em 0.12em 0.06em; line-height: 1; white-space: nowrap; }
+    [data-composition-id="scene-4"] .in, [data-composition-id="scene-4"] .ch { display: inline-block; }
+    [data-composition-id="scene-4"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; }
+    [data-composition-id="scene-4"] .pf { font-family: "Playfair Display", serif; font-style: italic; font-weight: 800; color: #f7c21a; }
+    [data-composition-id="scene-4"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: 0.34em; text-transform: uppercase; }
+    [data-composition-id="scene-4"] .ombre { text-shadow: 0 8px 40px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5); }
+    [data-composition-id="scene-4"] .jaune { color: #f7c21a; }
+    [data-composition-id="scene-4"] .rouge { color: #e3262b; }
+    [data-composition-id="scene-4"] .fond { background: radial-gradient(120% 80% at 50% 40%, #24130a 0%, #0c0705 55%, #040202 100%); }
+    [data-composition-id="scene-4"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; }
+    [data-composition-id="scene-4"] .filet { width: 420px; height: 3px; background: linear-gradient(90deg, rgba(247,194,26,0), #f7c21a 25%, #ffe08a 50%, #f7c21a 75%, rgba(247,194,26,0)); box-shadow: 0 0 16px rgba(247,194,26,0.6); }
+    [data-composition-id="scene-4"] .vign { background: radial-gradient(110% 75% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.75) 100%); }
+    [data-composition-id="scene-4"] .balai { position: absolute; top: -20%; width: 34%; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,240,210,0.55) 50%, rgba(255,255,255,0) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="scene-4" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-4-cadre" data-start="0" data-duration="10.185">
+    <div class="plein" id="s4-fond" style="background: radial-gradient(70% 45% at 50% 46%, #3b2312 0%, #120a06 55%, #030202 100%);"></div>
+    <div class="abs" id="s4-ombre" style="left: 40px; top: 470px; width: 1000px; height: 1000px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,0.85) 70%, rgba(0,0,0,0)); transform: translateY(40px) scale(1.06);"></div>
+    <img class="abs" id="s4-pz" src="assets/v2/pizza-dessus.jpg" alt="Pizza boisée" style="left: 60px; top: 480px; width: 960px; height: 960px; border-radius: 50%;" />
+    <div class="abs" id="s4-spot" style="left: 60px; top: 480px; width: 960px; height: 960px; border-radius: 50%; background: radial-gradient(60% 60% at 40% 35%, rgba(255,230,190,0.28), rgba(0,0,0,0) 60%, rgba(0,0,0,0.45) 100%);"></div>
+    <img class="abs" id="s4-v0" src="assets/v2/vapeur-0.png" alt="" style="left: 200px; top: 420px; width: 420px; height: 700px; opacity: 0;" />
+    <img class="abs" id="s4-v1" src="assets/v2/vapeur-1.png" alt="" style="left: 430px; top: 420px; width: 420px; height: 700px; opacity: 0;" />
+    <img class="abs" id="s4-v2" src="assets/v2/vapeur-2.png" alt="" style="left: 660px; top: 420px; width: 420px; height: 700px; opacity: 0;" />
+    <div class="plein" id="s4-mac" style="overflow: hidden;"><img id="s4-mi" class="abs" src="assets/v2/pizza-macro.jpg" alt="Pizza boisée, gros plan" style="left: 0; top: 0; width: 3110px; height: 2363px; transform-origin: 0 0;" /><div class="plein vign"></div><div class="plein" style="background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.65) 80%);"></div></div>
+    <div class="bloc" id="s4-t1" style="top: 300px">
+      <div class="l ui ombre" style="font-size: 36px"><span class="in" id="s4-star">La vraie star</span></div>
+      <div class="l an ombre" style="font-size: 230px; margin-top: -10px"><span class="in"><span class="ch">B</span><span class="ch">o</span><span class="ch">i</span><span class="ch">s</span><span class="ch">é</span><span class="ch">e</span></span></div>
+      <div id="s4-trait" style="width: 300px; height: 10px; background: #e3262b; margin-top: 4px;"></div>
+    </div>
+    <div class="bloc" id="s4-l0" style="top: 1000px">
+      <div class="l ui jaune ombre" style="font-size: 30px"><span class="in" id="s4-n0">01</span></div>
+      <div class="l an ombre" style="font-size: 112px"><span class="in" id="s4-w0">Poulet</span></div>
+    </div>
+    <div class="bloc" id="s4-l1" style="top: 1000px">
+      <div class="l ui jaune ombre" style="font-size: 30px"><span class="in" id="s4-n1">02</span></div>
+      <div class="l an ombre" style="font-size: 112px"><span class="in" id="s4-w1">Poivrons</span></div>
+    </div>
+    <div class="bloc" id="s4-l2" style="top: 1000px">
+      <div class="l ui jaune ombre" style="font-size: 30px"><span class="in" id="s4-n2">03</span></div>
+      <div class="l an ombre" style="font-size: 92px"><span class="in" id="s4-w2">Fromage fondant</span></div>
+    </div>
+    <div class="bloc" id="s4-l3" style="top: 1000px">
+      <div class="l ui jaune ombre" style="font-size: 30px"><span class="in" id="s4-n3">04</span></div>
+      <div class="l an ombre" style="font-size: 112px"><span class="in" id="s4-w3">Pâte dorée</span></div>
+    </div>
+    <div class="bloc" id="s4-t2" style="top: 300px">
+      <div class="l ui ombre" style="font-size: 36px"><span class="in" id="s4-notre">La pizza boisée</span></div>
+      <div class="l an jaune ombre" style="font-size: 100px"><span class="in" id="s4-inc">Incontournable</span></div>
+    </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('[data-composition-id="scene-4"]', { clipPath: "circle(0% at 50% 50%)" }, { clipPath: "circle(75% at 50% 50%)", duration: 0.6, ease: "power2.inOut" }, 0);
+    tl.fromTo("#s4-pz", { rotation: -10, scale: 0.86 }, { rotation: 14, scale: 1.0, duration: 10.185, ease: "none" }, 0);
+    tl.fromTo(["#s4-spot", "#s4-ombre"], { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 0.15);
+    tl.fromTo("#s4-v0", { y: 260, opacity: 0, scale: 0.8 }, { y: -220, opacity: 0.55, scale: 1.25, duration: 3.2, ease: "sine.out", repeat: 4, delay: 0 }, 0.6);
+    tl.fromTo("#s4-v1", { y: 260, opacity: 0, scale: 0.8 }, { y: -220, opacity: 0.55, scale: 1.25, duration: 3.2, ease: "sine.out", repeat: 4, delay: 0 }, 1.6);
+    tl.fromTo("#s4-v2", { y: 260, opacity: 0, scale: 0.8 }, { y: -220, opacity: 0.55, scale: 1.25, duration: 3.2, ease: "sine.out", repeat: 4, delay: 0 }, 2.6);
+    tl.fromTo("#s4-star", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.88);
+    tl.fromTo("#s4-t1 .ch", { yPercent: 130, scale: 1.3 }, { yPercent: 0, scale: 1, duration: 0.5, ease: "expo.out", stagger: 0.04 }, 2.7600000000000002);
+    tl.fromTo("#s4-trait", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.out" }, 3.06);
+    tl.fromTo("#s4-mac", { opacity: 0, scale: 0.55 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.inOut" }, 3.67);
+    tl.fromTo("#s4-mi", { x: -756, y: -443, scale: 1 }, { x: -756, y: -443, scale: 1, duration: 0.01 }, 3.67);
+    tl.to("#s4-mi", { x: -886, y: -443, duration: 0.55, ease: "power2.inOut" }, 3.71);
+    tl.to("#s4-mi", { x: -950, y: -443, duration: 0.16, ease: "none" }, 4.32);
+    tl.to("#s4-mi", { x: -1577, y: -77, duration: 0.5, ease: "power2.inOut" }, 4.55);
+    tl.to("#s4-mi", { x: -1642, y: -34, duration: 0.32, ease: "none" }, 5.08);
+    tl.to("#s4-mi", { x: -432, y: -390, duration: 0.5, ease: "power2.inOut" }, 5.47);
+    tl.to("#s4-mi", { x: -497, y: -347, duration: 0.98, ease: "none" }, 6.0);
+    tl.to("#s4-mi", { x: -2030, y: -443, duration: 0.5, ease: "power2.inOut" }, 7.05);
+    tl.to("#s4-mi", { x: -2030, y: -443, duration: 0.84, ease: "none" }, 7.58);
+    tl.to("#s4-mac", { opacity: 0, scale: 0.6, duration: 0.55, ease: "power3.inOut" }, 8.47);
+    tl.fromTo("#s4-n0", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 3.97);
+    tl.fromTo("#s4-w0", { yPercent: 120 }, { yPercent: 0, duration: 0.5, ease: "expo.out" }, 4.02);
+    tl.fromTo("#s4-n1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 4.73);
+    tl.fromTo("#s4-w1", { yPercent: 120 }, { yPercent: 0, duration: 0.5, ease: "expo.out" }, 4.78);
+    tl.fromTo("#s4-n2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 5.65);
+    tl.fromTo("#s4-w2", { yPercent: 120 }, { yPercent: 0, duration: 0.5, ease: "expo.out" }, 5.7);
+    tl.fromTo("#s4-n3", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 7.23);
+    tl.fromTo("#s4-w3", { yPercent: 120 }, { yPercent: 0, duration: 0.5, ease: "expo.out" }, 7.28);
+    tl.fromTo("#s4-notre", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 8.870000000000001);
+    tl.fromTo("#s4-inc", { yPercent: 120 }, { yPercent: 0, duration: 0.55, ease: "expo.out" }, 9.02);
+    tl.fromTo("#s4-t1", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.88);
+    tl.to("#s4-t1", { opacity: 0, duration: 0.12, ease: "none" }, 3.6);
+    tl.fromTo("#s4-l0", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 3.97);
+    tl.to("#s4-l0", { opacity: 0, duration: 0.12, ease: "none" }, 4.56);
+    tl.fromTo("#s4-l1", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 4.73);
+    tl.to("#s4-l1", { opacity: 0, duration: 0.12, ease: "none" }, 5.48);
+    tl.fromTo("#s4-l2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 5.65);
+    tl.to("#s4-l2", { opacity: 0, duration: 0.12, ease: "none" }, 7.06);
+    tl.fromTo("#s4-l3", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 7.23);
+    tl.to("#s4-l3", { opacity: 0, duration: 0.12, ease: "none" }, 8.65);
+    tl.fromTo("#s4-t2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 8.87);
+    window.__timelines["scene-4"] = tl;
+  </script>
+</template>

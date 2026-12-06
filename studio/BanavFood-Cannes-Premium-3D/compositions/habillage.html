@@ -1,0 +1,15 @@
+<template>
+  <style>
+    [data-composition-id="habillage"] { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    #hab-grain { position: absolute; left: -64px; top: -64px; width: 1208px; height: 2048px; background: url("assets/v2/grain.png"); opacity: 0.55; mix-blend-mode: overlay; }
+    #hab-vign { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%); }
+  </style>
+  <div id="root" data-composition-id="habillage" data-width="1080" data-height="1920">
+    <div id="hab-cadre" class="clip" data-start="0" data-duration="45.03" data-layout-allow-overflow style="position: absolute; inset: 0;"><div id="hab-grain"></div><div id="hab-vign"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hab-grain", { x: 0, y: 0 }, { x: 60, y: 40, duration: 45.03, ease: "steps(1080)" }, 0);
+    window.__timelines["habillage"] = tl;
+  </script>
+</template>

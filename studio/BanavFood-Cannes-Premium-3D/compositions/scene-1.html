@@ -1,0 +1,70 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-1"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-1"] .abs { position: absolute; }
+    [data-composition-id="scene-1"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-1"] .bloc { position: absolute; left: 195px; width: 690px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-1"] .l { display: block; overflow: hidden; padding: 0.14em 0.12em 0.06em; line-height: 1; white-space: nowrap; }
+    [data-composition-id="scene-1"] .in, [data-composition-id="scene-1"] .ch { display: inline-block; }
+    [data-composition-id="scene-1"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; }
+    [data-composition-id="scene-1"] .pf { font-family: "Playfair Display", serif; font-style: italic; font-weight: 800; color: #f7c21a; }
+    [data-composition-id="scene-1"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: 0.34em; text-transform: uppercase; }
+    [data-composition-id="scene-1"] .ombre { text-shadow: 0 8px 40px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5); }
+    [data-composition-id="scene-1"] .jaune { color: #f7c21a; }
+    [data-composition-id="scene-1"] .rouge { color: #e3262b; }
+    [data-composition-id="scene-1"] .fond { background: radial-gradient(120% 80% at 50% 40%, #24130a 0%, #0c0705 55%, #040202 100%); }
+    [data-composition-id="scene-1"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; }
+    [data-composition-id="scene-1"] .filet { width: 420px; height: 3px; background: linear-gradient(90deg, rgba(247,194,26,0), #f7c21a 25%, #ffe08a 50%, #f7c21a 75%, rgba(247,194,26,0)); box-shadow: 0 0 16px rgba(247,194,26,0.6); }
+    [data-composition-id="scene-1"] .vign { background: radial-gradient(110% 75% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.75) 100%); }
+    [data-composition-id="scene-1"] .balai { position: absolute; top: -20%; width: 34%; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,240,210,0.55) 50%, rgba(255,255,255,0) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="scene-1" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-1-cadre" data-start="0" data-duration="4.62">
+    <div class="plein fond" id="s1-fond"></div>
+    <img class="bokeh" id="s1-bk1" src="assets/v2/bokeh-1.png" alt="" />
+    <img class="bokeh" id="s1-bk0" src="assets/v2/bokeh-0.png" alt="" />
+    <div class="abs" id="s1-rai" style="left: -300px; top: 905px; width: 1700px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, rgba(247,194,26,0), #ffe7a8 50%, rgba(247,194,26,0)); box-shadow: 0 0 40px 10px rgba(247,160,40,0.55);"></div>
+    <div class="bloc" id="s1-t1" style="top: 700px">
+      <div class="l an ombre" style="font-size: 210px"><span class="in"><span class="ch">C</span><span class="ch">a</span><span class="ch">n</span><span class="ch">n</span><span class="ch">e</span><span class="ch">s</span></span></div>
+      <div class="l ui ombre" style="font-size: 38px; margin-top: 10px"><span class="in" id="s1-prep">Préparez-vous</span></div>
+    </div>
+    <div class="abs" id="s1-halo" style="left: 90px; top: 380px; width: 900px; height: 900px; border-radius: 50%; background: radial-gradient(circle, rgba(247,194,26,0.45) 0%, rgba(227,38,43,0.25) 35%, rgba(0,0,0,0) 70%);"></div>
+    <div class="abs" id="s1-b1" style="left: -200px; top: 760px; width: 1480px; height: 86px; background: #e3262b; transform: rotate(-16deg);"></div>
+    <div class="abs" id="s1-b2" style="left: -200px; top: 870px; width: 1480px; height: 26px; background: #f7c21a; transform: rotate(-16deg);"></div>
+    <img class="abs" id="s1-logo" src="assets/logo/logo-banav-food.png" alt="Banav' Food" style="left: 252px; top: 470px; width: 576px; height: 598px; filter: drop-shadow(0 24px 50px rgba(0,0,0,0.7));" />
+    <div class="abs" id="s1-lumi" style="left: 252px; top: 470px; width: 576px; height: 598px; overflow: hidden; -webkit-mask-image: url(assets/logo/logo-banav-food.png); mask-image: url(assets/logo/logo-banav-food.png); -webkit-mask-size: 100% 100%; mask-size: 100% 100%;"><div class="balai" id="s1-balai"></div></div>
+    <div class="bloc" id="s1-t2" style="top: 1110px">
+      <div class="l pf ombre" style="font-size: 66px"><span class="in" id="s1-vague">une vague de gourmandise</span></div>
+    </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(["#s1-bk0", "#s1-bk1"], { opacity: 0, y: 0 }, { opacity: 1, y: -120, duration: 4.62, ease: "none", stagger: 0 }, 0);
+    tl.fromTo("#s1-bk1", { scale: 1.1 }, { scale: 1.0, duration: 4.62, ease: "none" }, 0);
+    tl.fromTo("#s1-rai", { x: -1500, opacity: 1 }, { x: 1500, duration: 1.1, ease: "power2.inOut" }, 0);
+    tl.fromTo("#s1-t1 .ch", { yPercent: 55 }, { yPercent: 0, duration: 0.7, ease: "expo.out", stagger: 0.05 }, 0);
+    tl.fromTo("#s1-t1", { scale: 1 }, { scale: 1.08, duration: 1.91, ease: "none" }, 0);
+    tl.fromTo("#s1-prep", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.8899999999999999);
+    tl.fromTo("#s1-t1", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(12px)", duration: 0.3, ease: "power2.in", immediateRender: false }, 1.46);
+    tl.fromTo("#s1-halo", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.9, ease: "power3.out" }, 1.6099999999999999);
+    tl.fromTo("#s1-b1", { xPercent: -110 }, { xPercent: 0, duration: 0.6, ease: "expo.out" }, 1.71);
+    tl.fromTo("#s1-b2", { xPercent: 110 }, { xPercent: 0, duration: 0.6, ease: "expo.out" }, 1.79);
+    tl.fromTo(["#s1-b1", "#s1-b2"], { x: 0 }, { x: -60, duration: 2.71, ease: "none", immediateRender: false }, 2.31);
+    tl.fromTo("#s1-logo", { opacity: 0, scale: 0.78, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.8, ease: "back.out(1.6)" }, 1.8099999999999998);
+    tl.to("#s1-logo", { scale: 1.05, duration: 2.01, ease: "none" }, 2.61);
+    tl.fromTo("#s1-balai", { xPercent: -120 }, { xPercent: 320, duration: 0.9, ease: "power2.inOut" }, 2.21);
+    tl.fromTo("#s1-vague", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 2.87);
+    tl.to("#s1-rai", { opacity: 0, duration: 0.12, ease: "none" }, 1.48);
+    tl.fromTo("#s1-b1", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 1.71);
+    tl.fromTo("#s1-b2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 1.71);
+    tl.fromTo("#s1-lumi", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 2.21);
+    tl.to("#s1-lumi", { opacity: 0, duration: 0.12, ease: "none" }, 3.29);
+    tl.fromTo("#s1-t2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 2.87);
+    window.__timelines["scene-1"] = tl;
+  </script>
+</template>

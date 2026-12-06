@@ -1,0 +1,101 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-5"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-5"] .abs { position: absolute; }
+    [data-composition-id="scene-5"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-5"] .bloc { position: absolute; left: 195px; width: 690px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-5"] .l { display: block; overflow: hidden; padding: 0.14em 0.12em 0.06em; line-height: 1; white-space: nowrap; }
+    [data-composition-id="scene-5"] .in, [data-composition-id="scene-5"] .ch { display: inline-block; }
+    [data-composition-id="scene-5"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; }
+    [data-composition-id="scene-5"] .pf { font-family: "Playfair Display", serif; font-style: italic; font-weight: 800; color: #f7c21a; }
+    [data-composition-id="scene-5"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: 0.34em; text-transform: uppercase; }
+    [data-composition-id="scene-5"] .ombre { text-shadow: 0 8px 40px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5); }
+    [data-composition-id="scene-5"] .jaune { color: #f7c21a; }
+    [data-composition-id="scene-5"] .rouge { color: #e3262b; }
+    [data-composition-id="scene-5"] .fond { background: radial-gradient(120% 80% at 50% 40%, #24130a 0%, #0c0705 55%, #040202 100%); }
+    [data-composition-id="scene-5"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; }
+    [data-composition-id="scene-5"] .filet { width: 420px; height: 3px; background: linear-gradient(90deg, rgba(247,194,26,0), #f7c21a 25%, #ffe08a 50%, #f7c21a 75%, rgba(247,194,26,0)); box-shadow: 0 0 16px rgba(247,194,26,0.6); }
+    [data-composition-id="scene-5"] .vign { background: radial-gradient(110% 75% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.75) 100%); }
+    [data-composition-id="scene-5"] .balai { position: absolute; top: -20%; width: 34%; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,240,210,0.55) 50%, rgba(255,255,255,0) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="scene-5" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-5-cadre" data-start="0" data-duration="7.148">
+    <div class="plein fond" id="s5-fond"></div>
+    <img class="bokeh" id="s5-bk" src="assets/v2/bokeh-1.png" alt="" style="opacity: 0.55" />
+    <div class="abs" id="s5-halo" style="left: 40px; top: 360px; width: 1000px; height: 1000px; border-radius: 50%; background: radial-gradient(circle, rgba(227,38,43,0.30), rgba(0,0,0,0) 65%);"></div>
+    <img class="abs" id="s5-i0" src="assets/v2/tenders.png" alt="Tenders" style="left: 190px; top: 560px; width: 700px; height: 420px; object-fit: contain; filter: drop-shadow(0 26px 34px rgba(0,0,0,0.6));" />
+    <div class="bloc" id="s5-w0" style="top: 1000px">
+      <div class="l an ombre" style="font-size: 128px"><span class="in"><span class="ch">T</span><span class="ch">e</span><span class="ch">n</span><span class="ch">d</span><span class="ch">e</span><span class="ch">r</span><span class="ch">s</span></span></div>
+    </div>
+    <img class="abs" id="s5-i1" src="assets/v2/nuggets.png" alt="Nuggets" style="left: 190px; top: 560px; width: 700px; height: 420px; object-fit: contain; filter: drop-shadow(0 26px 34px rgba(0,0,0,0.6));" />
+    <div class="bloc" id="s5-w1" style="top: 1000px">
+      <div class="l an ombre" style="font-size: 128px"><span class="in"><span class="ch">N</span><span class="ch">u</span><span class="ch">g</span><span class="ch">g</span><span class="ch">e</span><span class="ch">t</span><span class="ch">s</span></span></div>
+    </div>
+    <img class="abs" id="s5-i2" src="assets/v2/cordon-bleu.png" alt="Cordon bleu" style="left: 190px; top: 560px; width: 700px; height: 420px; object-fit: contain; filter: drop-shadow(0 26px 34px rgba(0,0,0,0.6));" />
+    <div class="bloc" id="s5-w2" style="top: 1000px">
+      <div class="l an ombre" style="font-size: 128px"><span class="in"><span class="ch">C</span><span class="ch">o</span><span class="ch">r</span><span class="ch">d</span><span class="ch">o</span><span class="ch">n</span><span class="ch">&nbsp;</span><span class="ch">b</span><span class="ch">l</span><span class="ch">e</span><span class="ch">u</span></span></div>
+    </div>
+    <img class="abs" id="s5-i3" src="assets/v2/smash-classic.png" alt="Burgers" style="left: 190px; top: 560px; width: 700px; height: 420px; object-fit: contain; filter: drop-shadow(0 26px 34px rgba(0,0,0,0.6));" />
+    <div class="bloc" id="s5-w3" style="top: 1000px">
+      <div class="l an ombre" style="font-size: 128px"><span class="in"><span class="ch">B</span><span class="ch">u</span><span class="ch">r</span><span class="ch">g</span><span class="ch">e</span><span class="ch">r</span><span class="ch">s</span></span></div>
+    </div>
+    <img class="abs" id="s5-i4" src="assets/v2/tacos.png" alt="Tacos" style="left: 190px; top: 560px; width: 700px; height: 420px; object-fit: contain; filter: drop-shadow(0 26px 34px rgba(0,0,0,0.6));" />
+    <div class="bloc" id="s5-w4" style="top: 1000px">
+      <div class="l an ombre" style="font-size: 128px"><span class="in"><span class="ch">T</span><span class="ch">a</span><span class="ch">c</span><span class="ch">o</span><span class="ch">s</span></span></div>
+    </div>
+    <div class="abs" id="s5-r1" data-layout-allow-overflow style="left: 0; top: 760px; display: flex; white-space: nowrap; transform: rotate(-5deg);"><img src="assets/v2/smash-americain.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /><img src="assets/v2/chicken-pane.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /><img src="assets/v2/smash-honey.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /></div>
+    <div class="abs" id="s5-r2" data-layout-allow-overflow style="left: 0; top: 1060px; display: flex; white-space: nowrap; transform: rotate(-5deg);"><img src="assets/v2/escalope.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /><img src="assets/v2/smash-double.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /><img src="assets/v2/viande-hachee.png" alt="" style="height: 300px; width: 420px; object-fit: contain; margin: 0 18px; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.55));" /></div>
+    <div class="bloc" id="s5-n" style="top: 330px">
+      <div class="l ui ombre" style="font-size: 36px"><span class="in" id="s5-de">Et de nombreuses</span></div>
+      <div class="l an jaune ombre" style="font-size: 140px"><span class="in"><span class="ch">N</span><span class="ch">o</span><span class="ch">u</span><span class="ch">v</span><span class="ch">e</span><span class="ch">a</span><span class="ch">u</span><span class="ch">t</span><span class="ch">é</span><span class="ch">s</span></span></div>
+    </div>
+    <div class="bloc" id="s5-e" style="top: 1150px">
+      <div class="l pf ombre" style="font-size: 66px"><span class="in" id="s5-env" style="display:inline-block; background: rgba(12,7,5,.82); padding: 6px 34px 14px; border-radius: 60px; box-shadow: 0 10px 40px rgba(0,0,0,.6)">pour toutes les envies</span></div>
+    </div>
+
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('[data-composition-id="scene-5"]', { scale: 1.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "power3.out" }, 0);
+    tl.fromTo("#s5-bk", { y: 0 }, { y: -200, duration: 7.148, ease: "none" }, 0);
+    tl.fromTo("#s5-i0", { opacity: 0, scale: 0.55, rotation: 14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, 0.38);
+    tl.fromTo("#s5-w0 .ch", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", stagger: 0.025 }, 0.38);
+    tl.to("#s5-i0", { opacity: 0, scale: 1.25, y: -80, duration: 0.25, ease: "power2.in" }, 0.88);
+    tl.to("#s5-w0", { opacity: 0, y: -50, duration: 0.25, ease: "power2.in" }, 0.88);
+    tl.fromTo("#s5-i1", { opacity: 0, scale: 0.55, rotation: -14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.08);
+    tl.fromTo("#s5-w1 .ch", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", stagger: 0.025 }, 1.08);
+    tl.to("#s5-i1", { opacity: 0, scale: 1.25, y: -80, duration: 0.25, ease: "power2.in" }, 1.55);
+    tl.to("#s5-w1", { opacity: 0, y: -50, duration: 0.25, ease: "power2.in" }, 1.55);
+    tl.fromTo("#s5-i2", { opacity: 0, scale: 0.55, rotation: 14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.75);
+    tl.fromTo("#s5-w2 .ch", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", stagger: 0.025 }, 1.75);
+    tl.to("#s5-i2", { opacity: 0, scale: 1.25, y: -80, duration: 0.25, ease: "power2.in" }, 2.33);
+    tl.to("#s5-w2", { opacity: 0, y: -50, duration: 0.25, ease: "power2.in" }, 2.33);
+    tl.fromTo("#s5-i3", { opacity: 0, scale: 0.55, rotation: -14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, 2.53);
+    tl.fromTo("#s5-w3 .ch", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", stagger: 0.025 }, 2.53);
+    tl.to("#s5-i3", { opacity: 0, scale: 1.25, y: -80, duration: 0.25, ease: "power2.in" }, 3.06);
+    tl.to("#s5-w3", { opacity: 0, y: -50, duration: 0.25, ease: "power2.in" }, 3.06);
+    tl.fromTo("#s5-i4", { opacity: 0, scale: 0.55, rotation: 14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, 3.26);
+    tl.fromTo("#s5-w4 .ch", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)", stagger: 0.025 }, 3.26);
+    tl.to("#s5-i4", { opacity: 0, scale: 1.25, y: -80, duration: 0.25, ease: "power2.in" }, 4.04);
+    tl.to("#s5-w4", { opacity: 0, y: -50, duration: 0.25, ease: "power2.in" }, 4.04);
+    tl.fromTo("#s5-r1", { x: 0, opacity: 0 }, { x: -420, opacity: 1, duration: 2.958, ease: "none" }, 4.1899999999999995);
+    tl.fromTo("#s5-r2", { x: -280, opacity: 0 }, { x: 120, opacity: 1, duration: 2.858, ease: "none" }, 4.29);
+    tl.fromTo("#s5-de", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 4.1899999999999995);
+    tl.fromTo("#s5-n .ch", { yPercent: 130 }, { yPercent: 0, duration: 0.5, ease: "expo.out", stagger: 0.035 }, 4.54);
+    tl.fromTo("#s5-env", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 4.89);
+
+    tl.fromTo("#s5-w0", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.38);
+    tl.fromTo("#s5-w1", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 1.08);
+    tl.fromTo("#s5-w2", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 1.75);
+    tl.fromTo("#s5-w3", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 2.53);
+    tl.fromTo("#s5-w4", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 3.26);
+    tl.fromTo("#s5-n", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 4.19);
+    tl.fromTo("#s5-e", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 4.89);
+    window.__timelines["scene-5"] = tl;
+  </script>
+</template>

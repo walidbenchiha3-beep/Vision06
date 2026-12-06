@@ -11,18 +11,21 @@ import subprocess
 import numpy as np
 from scipy.io import wavfile
 
-SR, DUREE = 48000, 46.6
+SR = 48000
 ICI = os.path.dirname(os.path.abspath(__file__))
 P = lambda *a: os.path.join(ICI, '..', *a)
 # départ global de chaque réplique (s) : début de scène + respiration
-VOIX = {'s1': 0.40, 's2': 5.60, 's3': 12.10, 's4': 17.90, 's5': 27.60, 's6': 33.80, 's7': 42.20}
+MONT = json.load(open(P('audio', 'montage.json')))
+VOIX, TEMPO, DUREE = MONT['voix'], MONT['tempo'], MONT['total']
 GAIN_SFX_DB = -11.0
 
 N = int(SR * DUREE)
 mix = np.zeros((N, 2))
 durees = json.load(open(P('audio', 'voix', 'durees.json')))
 for k, debut in VOIX.items():
-    sr, x = wavfile.read(P('audio', 'voix', f'{k}.wav'))
+    tmp = P('audio', f'.{k}-t.wav')
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', P('audio', 'voix', f'{k}.wav'), '-af', f'atempo={TEMPO}', '-ar', str(SR), tmp], check=True)
+    sr, x = wavfile.read(tmp); os.remove(tmp)
     assert sr == SR, (k, sr)
     x = x.astype(np.float64) / 32768.0
     if x.ndim == 2:
@@ -46,7 +49,7 @@ mesure = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', brut, '-af'
 m = json.loads(mesure[mesure.rindex('{'):mesure.rindex('}') + 1])
 filtre = (f"loudnorm={cible}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
           f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', brut, '-af', filtre, '-ar', str(SR), '-ac', '2',
+subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', brut, '-af', filtre + ',apad', '-ar', str(SR), '-ac', '2',
                 '-t', str(DUREE), P('audio', 'bande-son.wav')], check=True)
 os.remove(brut)
 print('écrit audio/bande-son.wav')

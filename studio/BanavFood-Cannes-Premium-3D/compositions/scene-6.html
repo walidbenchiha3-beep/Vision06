@@ -1,0 +1,53 @@
+<template>
+  <style>
+    @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-400-normal.woff2") format("woff2"); font-weight: 400; }
+    @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-800-normal.woff2") format("woff2"); font-weight: 800; }
+    @font-face { font-family: "Playfair Display"; src: url("assets/fonts/PlayfairDisplay-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
+    [data-composition-id="scene-6"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="scene-6"] .abs { position: absolute; }
+    [data-composition-id="scene-6"] .plein { position: absolute; inset: 0; }
+    [data-composition-id="scene-6"] .bloc { position: absolute; left: 195px; width: 690px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    [data-composition-id="scene-6"] .l { display: block; overflow: hidden; padding: 0.14em 0.12em 0.06em; line-height: 1; white-space: nowrap; }
+    [data-composition-id="scene-6"] .in, [data-composition-id="scene-6"] .ch { display: inline-block; }
+    [data-composition-id="scene-6"] .an { font-family: "Anton", sans-serif; font-weight: 400; color: #fff4e6; text-transform: uppercase; }
+    [data-composition-id="scene-6"] .pf { font-family: "Playfair Display", serif; font-style: italic; font-weight: 800; color: #f7c21a; }
+    [data-composition-id="scene-6"] .ui { font-family: "Inter", sans-serif; font-weight: 800; color: #fff4e6; letter-spacing: 0.34em; text-transform: uppercase; }
+    [data-composition-id="scene-6"] .ombre { text-shadow: 0 8px 40px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5); }
+    [data-composition-id="scene-6"] .jaune { color: #f7c21a; }
+    [data-composition-id="scene-6"] .rouge { color: #e3262b; }
+    [data-composition-id="scene-6"] .fond { background: radial-gradient(120% 80% at 50% 40%, #24130a 0%, #0c0705 55%, #040202 100%); }
+    [data-composition-id="scene-6"] .bokeh { position: absolute; left: -160px; top: -240px; width: 1400px; height: 2400px; }
+    [data-composition-id="scene-6"] .filet { width: 420px; height: 3px; background: linear-gradient(90deg, rgba(247,194,26,0), #f7c21a 25%, #ffe08a 50%, #f7c21a 75%, rgba(247,194,26,0)); box-shadow: 0 0 16px rgba(247,194,26,0.6); }
+    [data-composition-id="scene-6"] .vign { background: radial-gradient(110% 75% at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.75) 100%); }
+    [data-composition-id="scene-6"] .balai { position: absolute; top: -20%; width: 34%; height: 140%; background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,240,210,0.55) 50%, rgba(255,255,255,0) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="scene-6" data-width="1080" data-height="1920">
+    <div class="plein clip" id="scene-6-cadre" data-start="0" data-duration="5.036">
+    <div class="plein" id="s6-fond" style="background: radial-gradient(90% 60% at 50% 45%, #fffc00 0%, #ffe600 70%, #f5cf00 100%);"></div>
+    <div class="abs" id="s6-raies" data-layout-allow-overflow style="left: -540px; top: -200px; width: 2160px; height: 2400px; background: repeating-linear-gradient(-16deg, rgba(0,0,0,0.045) 0 40px, rgba(0,0,0,0) 40px 120px);"></div>
+    <div class="bloc" id="s6-t" style="top: 420px">
+      <div class="l ui" style="font-size: 40px; color: #0b0806"><span class="in" id="s6-pour">Pour commander</span></div>
+      <div class="l ui" style="font-size: 32px; color: #0b0806; margin-top: 30px"><span class="in" id="s6-ret">Retrouvez-nous sur</span></div>
+      <div class="l an" style="font-size: 140px; color: #0b0806"><span class="in"><span class="ch">S</span><span class="ch">n</span><span class="ch">a</span><span class="ch">p</span><span class="ch">c</span><span class="ch">h</span><span class="ch">a</span><span class="ch">t</span></span></div>
+    </div>
+    <div class="abs" id="s6-pill" style="left: 180px; top: 900px; width: 720px; height: 140px; border-radius: 999px; background: #0b0806; box-shadow: 0 24px 60px rgba(0,0,0,0.35); display: flex; align-items: center;">
+      <img src="assets/logo/logo-banav-food-carre.png" alt="" style="width: 104px; height: 104px; margin-left: 18px; border-radius: 50%; background: #1a1210;" />
+      <div style="font-family: 'Inter', sans-serif; font-weight: 800; font-size: 62px; color: #fff4e6; margin-left: 30px; white-space: nowrap;"><span class="ch k">b</span><span class="ch k">a</span><span class="ch k">n</span><span class="ch k">a</span><span class="ch k">v</span><span class="ch k">f</span><span class="ch k">o</span><span class="ch k">o</span><span class="ch k">d</span><span class="ch k">0</span><span class="ch k">6</span></div>
+    </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('[data-composition-id="scene-6"]', { clipPath: "circle(0% at 50% 55%)" }, { clipPath: "circle(80% at 50% 55%)", duration: 0.5, ease: "power2.inOut" }, 0);
+    tl.fromTo("#s6-raies", { x: 0 }, { x: 240, duration: 5.036, ease: "none" }, 0);
+    tl.fromTo("#s6-pour", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.51);
+    tl.fromTo("#s6-ret", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.21);
+    tl.fromTo("#s6-t .ch", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out", stagger: 0.03 }, 1.88);
+    tl.fromTo("#s6-pill", { opacity: 0, scale: 0.7, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)" }, 2.14);
+    tl.fromTo("#s6-pill .k", { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none", stagger: 0.05 }, 2.44);
+    tl.to("#s6-pill", { scale: 1.04, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 3.34);
+    tl.fromTo("#s6-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.3);
+    window.__timelines["scene-6"] = tl;
+  </script>
+</template>

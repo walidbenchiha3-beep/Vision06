@@ -1,0 +1,326 @@
+[
+{
+"type": "montee",
+"t": 0.0,
+"gain": -14,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 0.05,
+"gain": -17,
+"pan": -0.3
+},
+{
+"type": "impact",
+"t": 1.86,
+"gain": -11,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 2.21,
+"gain": -20,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 4.02,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "ping",
+"t": 6.14,
+"gain": -22,
+"pan": 0.0
+},
+{
+"type": "souffle_court",
+"t": 7.26,
+"gain": -18,
+"pan": 0.5
+},
+{
+"type": "pop",
+"t": 8.12,
+"gain": -24,
+"pan": -0.4
+},
+{
+"type": "pop",
+"t": 8.9,
+"gain": -24,
+"pan": 0.4
+},
+{
+"type": "souffle",
+"t": 9.85,
+"gain": -16,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 10.5,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 11.13,
+"gain": -24,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 11.664,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 14.564,
+"gain": -14,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 15.454,
+"gain": -22,
+"pan": -0.3
+},
+{
+"type": "clic",
+"t": 16.564,
+"gain": -22,
+"pan": 0.3
+},
+{
+"type": "clic",
+"t": 17.494,
+"gain": -22,
+"pan": -0.3
+},
+{
+"type": "clic",
+"t": 18.444,
+"gain": -22,
+"pan": 0.3
+},
+{
+"type": "souffle",
+"t": 19.114,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "clunk",
+"t": 19.414,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "gresille",
+"t": 19.764,
+"gain": -34,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 22.274,
+"gain": -11,
+"pan": 0.0
+},
+{
+"type": "souffle_doux",
+"t": 23.084,
+"gain": -24,
+"pan": -0.3
+},
+{
+"type": "souffle_doux",
+"t": 23.844,
+"gain": -24,
+"pan": 0.3
+},
+{
+"type": "souffle_doux",
+"t": 24.764,
+"gain": -24,
+"pan": -0.3
+},
+{
+"type": "souffle_doux",
+"t": 26.344,
+"gain": -24,
+"pan": 0.3
+},
+{
+"type": "scintille",
+"t": 28.434,
+"gain": -22,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 28.949,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "tic",
+"t": 29.579,
+"gain": -21,
+"pan": -0.25
+},
+{
+"type": "tic",
+"t": 30.279,
+"gain": -21,
+"pan": 0.25
+},
+{
+"type": "tic",
+"t": 30.949,
+"gain": -21,
+"pan": -0.25
+},
+{
+"type": "tic",
+"t": 31.729,
+"gain": -21,
+"pan": 0.25
+},
+{
+"type": "tic",
+"t": 32.459,
+"gain": -21,
+"pan": -0.25
+},
+{
+"type": "souffle",
+"t": 33.289,
+"gain": -18,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 33.789,
+"gain": -17,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 35.747,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 37.997,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "pop",
+"t": 38.137,
+"gain": -20,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.437,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.487,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.537,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.587,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.637,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.687,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.737,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.787,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.837,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.887,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "clic",
+"t": 38.937,
+"gain": -26,
+"pan": 0.0
+},
+{
+"type": "souffle",
+"t": 40.433,
+"gain": -15,
+"pan": 0.0
+},
+{
+"type": "impact",
+"t": 40.933,
+"gain": -13,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 41.583,
+"gain": -21,
+"pan": 0.0
+},
+{
+"type": "pop",
+"t": 43.153,
+"gain": -22,
+"pan": 0.0
+},
+{
+"type": "scintille",
+"t": 43.83,
+"gain": -26,
+"pan": 0.0
+}
+]

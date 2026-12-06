@@ -16,16 +16,16 @@ MODELE = "eleven_v4"
 VOIX_RETENUE = "TX3LPaxmHKxFdv7VOQHJ"  # Liam (premade, autorisé en offre gratuite) — casting : meilleur score Whisper
 CANDIDATES = {"liam": "TX3LPaxmHKxFdv7VOQHJ", "charlie": "IKne3meq5aSn9XLyUdCD", "will": "bIHbv24MWmeRgasZH58o"}
 
-SCENES = {
-    "s1": "Cannes, préparez-vous… Banav Food revient avec encore plus de gourmandise !",
-    "s2": "Comme vous le savez déjà, chez Banav Food, notre spécialité, ce sont les incontournables saveurs lyonnaises.",
-    "s3": "Et cette fois-ci, on vous a préparé de nombreuses nouveautés pour vous régaler encore plus.",
-    "s4": "Et surtout, ne passez pas à côté de notre incontournable pizza boisée. Une pizza généreuse, gourmande, pleine de saveurs, comme on les aime à Lyon !",
-    "s5": "Et ce n’est pas tout ! Retrouvez également toutes nos autres spécialités, avec de quoi satisfaire toutes vos envies.",
-    "s6": "Une petite faim ou une grosse envie ? Retrouvez-nous directement sur Snapchat, Banav Food zéro six, pour passer votre commande.",
-    "s7": "Banav Food, les saveurs lyonnaises à Cannes. À très vite !",
+SCENES = {  # texte publicitaire v2 (refonte) — produits et ingrédients conformes à la carte et à la photo
+    "s1": "Cannes, préparez-vous ! Banav’ Food vous a réservé une vague de gourmandise.",
+    "s2": "Ici, on cultive les saveurs lyonnaises : le tacos, généreux et croustillant… et sa version gratinée, irrésistible.",
+    "s3": "Côté burgers, laissez-vous tenter par nos smash burgers : pain brioché, steak boucher, cheddar fondant et sauce maison.",
+    "s4": "Mais la vraie star, c’est elle : la pizza boisée. Du poulet, des poivrons, un fromage fondant… et une pâte dorée à souhait. Notre incontournable !",
+    "s5": "Tenders, nuggets, cordon bleu, burgers, tacos… et de nombreuses nouveautés : il y en a pour toutes les envies.",
+    "s6": "Pour commander, retrouvez-nous sur Snapchat : Banav Food zéro six.",
+    "s7": "Banav Food. Les saveurs lyonnaises, à Cannes.",
 }
-REGLAGES = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.0}
+REGLAGES = {"stability": 0.35, "similarity_boost": 0.8, "style": 0.5, "use_speaker_boost": True, "speed": 1.0}
 
 
 def generer(texte: str, voice_id: str, sortie: Path, precedent: str | None = None, suivant: str | None = None) -> float:
