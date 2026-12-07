@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noir: #0b0706;
+  --color-encre: #140d0b;
+  --color-carte: #1b1311;
+  --color-rouge: #e3262b;
+  --color-rouge-vif: #ff4a3d;
+  --color-or: #f7c21a;
+  --color-creme: #fff4e6;
+  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+body { background: var(--color-noir); color: var(--color-creme); font-family: var(--font-sans); }
+::selection { background: var(--color-rouge); color: #fff; }
+
+@layer components {
+  .btn-primaire {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl px-6 min-h-12 font-extrabold text-white transition active:scale-[.97] disabled:opacity-40 disabled:pointer-events-none;
+    background: linear-gradient(180deg, #ff4b3e, #d8191f);
+    box-shadow: 0 12px 30px rgba(227, 38, 43, .38), inset 0 1px 0 rgba(255, 255, 255, .35);
+  }
+  .btn-primaire:hover { filter: brightness(1.08); box-shadow: 0 16px 40px rgba(227, 38, 43, .5), inset 0 1px 0 rgba(255, 255, 255, .35); }
+  .btn-second {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl px-6 min-h-12 font-bold border border-creme/20 bg-creme/5 text-creme transition hover:bg-creme/10 hover:border-or/60 active:scale-[.97];
+  }
+  .carte-premium {
+    @apply rounded-3xl border border-creme/10;
+    background: linear-gradient(180deg, #1e1613, #150e0c);
+  }
+  .surtitre { @apply font-extrabold uppercase tracking-[.3em] text-xs sm:text-sm text-or; }
+  .titre { @apply font-display uppercase leading-[.95] tracking-tight; }
+  .puce {
+    @apply inline-flex items-center gap-2 rounded-full border border-creme/12 bg-creme/5 px-4 min-h-10 text-sm font-semibold transition;
+  }
+  .puce[data-actif="true"] { @apply border-rouge-vif bg-rouge/20 text-white; }
+  .champ {
+    @apply w-full rounded-2xl border border-creme/12 bg-carte px-4 min-h-12 text-base text-creme placeholder:text-creme/35 outline-none transition focus:border-or/70 focus:ring-2 focus:ring-or/20;
+  }
+  .lueur-fond {
+    background:
+      radial-gradient(60rem 40rem at 70% 10%, rgba(227, 38, 43, .22), transparent 60%),
+      radial-gradient(40rem 30rem at 10% 90%, rgba(247, 194, 26, .10), transparent 60%);
+  }
+}
+
+@keyframes tourne { to { transform: rotate(360deg); } }
+@keyframes vapeur { 0% { opacity: 0; transform: translateY(20px) scale(.9); } 40% { opacity: .55; } 100% { opacity: 0; transform: translateY(-120px) scale(1.25); } }
+.anim-tourne { animation: tourne 60s linear infinite; }
+.vapeur { animation: vapeur 5s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .anim-tourne, .vapeur { animation: none; } html { scroll-behavior: auto; } }
