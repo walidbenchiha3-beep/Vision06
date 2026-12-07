@@ -11,6 +11,8 @@ const securite = [
 const config: NextConfig = {
   poweredByHeader: false,
   images: {
+    // Les visuels sont déjà des WebP optimisés : servis tels quels (fiable sur tout hébergeur, Netlify compris).
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     remotePatterns: process.env.NEXT_PUBLIC_SUPABASE_URL
       ? [{ protocol: "https", hostname: new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).hostname, pathname: "/storage/v1/object/public/**" }]

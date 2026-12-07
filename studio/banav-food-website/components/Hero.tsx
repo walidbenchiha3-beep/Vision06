@@ -45,7 +45,7 @@ export default function Hero() {
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="surtitre">De Lyon à Cannes</motion.p>
           <h1 className="titre mt-4 text-[clamp(2.9rem,8.5vw,6.6rem)]">
             {["Découvrez", "les vraies saveurs", "lyonnaises"].map((l, i) => (
-              <span key={l} className="block overflow-hidden pb-1">
+              <span key={l} className="block overflow-hidden pb-1 pt-[0.18em] -mt-[0.18em]">
                 <motion.span className={`block ${i === 2 ? "text-or" : ""}`} initial={{ y: "105%" }} animate={{ y: 0 }} transition={{ delay: 0.3 + i * 0.12, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}>
                   {l}
                 </motion.span>
