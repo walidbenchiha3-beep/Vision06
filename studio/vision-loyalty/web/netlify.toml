@@ -1,0 +1,4 @@
+# Aperçu Netlify (la cible de production prévue reste Vercel, voir docs/INTEGRATIONS.md)
+[build]
+  command = "npx next build"
+  publish = ".next"
