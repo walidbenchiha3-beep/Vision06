@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Vision Loyalty",
+    "slug": "vision-loyalty",
+    "scheme": "visionloyalty",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#07060B",
+    "ios": {
+      "bundleIdentifier": "com.visionloyalty.app",
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "config": { "usesNonExemptEncryption": false },
+      "infoPlist": {
+        "NSCameraUsageDescription": "Vision Loyalty utilise la caméra pour scanner la carte de fidélité de vos clients et leur attribuer des points.",
+        "NSPhotoLibraryUsageDescription": "Vision Loyalty accède à vos photos pour choisir le logo et l'image de fond de votre carte de fidélité."
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyCollectedDataTypes": [
+          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeEmailAddress", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
+          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeName", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] },
+          { "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePurchaseHistory", "NSPrivacyCollectedDataTypeLinked": true, "NSPrivacyCollectedDataTypeTracking": false, "NSPrivacyCollectedDataTypePurposes": ["NSPrivacyCollectedDataTypePurposeAppFunctionality"] }
+        ]
+      }
+    },
+    "android": {
+      "package": "com.visionloyalty.app",
+      "versionCode": 1,
+      "adaptiveIcon": { "backgroundColor": "#07060B", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" },
+      "permissions": ["android.permission.CAMERA", "com.android.vending.BILLING"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.ACCESS_FINE_LOCATION"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single", "name": "Vision Loyalty", "themeColor": "#07060B" },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-secure-store",
+      "expo-font",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 180, "backgroundColor": "#07060B", "dark": { "backgroundColor": "#07060B" } }],
+      ["expo-camera", { "cameraPermission": "Vision Loyalty utilise la caméra pour scanner la carte de fidélité de vos clients et leur attribuer des points.", "microphonePermission": false, "recordAudioAndroid": false }],
+      ["expo-image-picker", { "photosPermission": "Vision Loyalty accède à vos photos pour choisir le logo et l'image de fond de votre carte de fidélité.", "cameraPermission": false, "microphonePermission": false }]
+    ],
+    "experiments": { "typedRoutes": true },
+    "extra": { "eas": { "projectId": "" } }
+  }
+}
